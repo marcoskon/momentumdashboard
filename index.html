@@ -513,6 +513,9 @@
   </div>
 
   <div class="section-label">Inversión por cuotapartista externo</div>
+  <div id="zofingen-alert" style="display:none;background:#fff3cd;border:1.5px solid #f59f00;border-radius:8px;padding:10px 16px;margin-bottom:10px;font-size:13px;color:#7a5a00;font-weight:600;">
+    ⚠ REVISAR con Zofingen — la suma de AYSA + PREVENCIÓN no coincide con el total reportado
+  </div>
   <div class="card" style="margin-bottom:14px;">
     <div class="card-title">Distribución de inversión — excluye Momentum Capital Investment</div>
     <div style="display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;">
@@ -1502,19 +1505,48 @@ init();
 // ── CUOTAPARTISTAS EXTERNOS ──
 let cpExternoChartInst = null;
 
+// Comitentes fijos de ZOFINGEN (cuotapartes Clase C)
+const ZOFINGEN_COMITENTES = [
+  { nombre: 'AYSA',                                              qty: 1366272992.21927  },
+  { nombre: 'PREVENCIÓN ASEGURADORA DE RIESGOS DEL TRABAJO SA', qty:  334081676.288218 },
+];
+
 function renderCPExterno(data) {
   const ext = data.cuotapartistas_ext || [];
   if (!ext.length) return;
 
+  // Precio VCP Clase C del día
+  const vcpC = data.cuotapartes?.C?.vcp ?? null;
+
   // Agrupar por nombre (sumar todas las clases)
   const totales = {};
   ext.forEach(c => { totales[c.nombre] = (totales[c.nombre] || 0) + c.inversion; });
+
+  // Detectar ZOFINGEN y expandirlo en sus comitentes
+  const alertEl = document.getElementById('zofingen-alert');
+  const ZOFI_KEY = Object.keys(totales).find(k => k.toUpperCase().includes('ZOFINGEN'));
+  if (ZOFI_KEY && vcpC) {
+    const zofiTotal = totales[ZOFI_KEY];
+    delete totales[ZOFI_KEY];
+    let sumaComitentes = 0;
+    ZOFINGEN_COMITENTES.forEach(c => {
+      const inv = c.qty * vcpC / 1000; // VCP en miles → dividir 1000 para ajustar unidad
+      totales[c.nombre] = inv;
+      sumaComitentes += inv;
+    });
+    // Verificar coherencia (tolerancia 0.5%)
+    const diff = Math.abs(sumaComitentes - zofiTotal) / (zofiTotal || 1);
+    if (alertEl) alertEl.style.display = diff > 0.005 ? 'block' : 'none';
+  } else {
+    if (alertEl) alertEl.style.display = 'none';
+  }
+
   const sorted  = Object.entries(totales).sort((a,b) => b[1] - a[1]);
   const nombres = sorted.map(x => x[0]);
   const montos  = sorted.map(x => x[1]);
   const total   = montos.reduce((s,v) => s + v, 0);
 
-  const bgColors = ['#1a56e8cc','#00a887cc','#e07b00cc','#d63347cc','#7c5cbfcc'];
+  const bgColors = ['#1a56e8cc','#00a887cc','#e07b00cc','#d63347cc','#7c5cbfcc','#2196f3cc','#ff7043cc'];
 
   if (cpExternoChartInst) cpExternoChartInst.destroy();
 
@@ -1567,11 +1599,15 @@ function renderCPExterno(data) {
   // Tabla simplificada: solo nombre, total y %
   const tbody = document.getElementById('cpExternoBody');
   if (!tbody) return;
-  tbody.innerHTML = sorted.map(([nombre, monto]) => `<tr>
-    <td class="name-col">${nombre}</td>
-    <td class="today-col">${fmt.money(monto)}</td>
-    <td class="delta-col" style="color:var(--muted)">${(monto/total*100).toFixed(1)}%</td>
-  </tr>`).join('') +
+  const zofiNames = new Set(ZOFINGEN_COMITENTES.map(c => c.nombre));
+  tbody.innerHTML = sorted.map(([nombre, monto]) => {
+    const esComitente = zofiNames.has(nombre);
+    return `<tr style="${esComitente ? 'background:rgba(28,86,232,0.04)' : ''}">
+      <td class="name-col" style="${esComitente ? 'padding-left:18px;font-size:12px;color:#555' : ''}">${esComitente ? '↳ ' : ''}${nombre}</td>
+      <td class="today-col">${fmt.money(monto)}</td>
+      <td class="delta-col" style="color:var(--muted)">${(monto/total*100).toFixed(1)}%</td>
+    </tr>`;
+  }).join('') +
   `<tr class="total-row">
     <td class="name-col">Total externos</td>
     <td class="today-col">${fmt.money(total)}</td>
