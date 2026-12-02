@@ -1,19 +1,19 @@
 {
   "meta": {
     "fecha_actual": "31/08/2026",
-    "fecha_anterior": "30/11/2026",
+    "fecha_anterior": "01/12/2026",
     "duration_dias": 5.0,
     "participes": 3
   },
   "patrimonial": {
     "activo_total": 62995575234.31,
-    "activo_total_prev": 87993875392.51,
+    "activo_total_prev": 92715091525.89,
     "pasivo_total": -474003428.22,
-    "pasivo_total_prev": -1169748213.82,
+    "pasivo_total_prev": -1177249929.5,
     "patrimonio_neto": 62521571806.09,
-    "patrimonio_neto_prev": 86824127178.69,
+    "patrimonio_neto_prev": 91537841596.39,
     "creditos_totales": 1416161104.73,
-    "creditos_totales_prev": 2178978116.81,
+    "creditos_totales_prev": 2070828937.65,
     "liquidez_corriente": 132.9,
     "pct_pyme": 72.8,
     "liquidez_efectiva": 1071731511.49
@@ -29,33 +29,33 @@
   },
   "cartera": {
     "cpd_pesos": 53773464546,
-    "cpd_pesos_prev": 74583072994,
+    "cpd_pesos_prev": 76860579934,
     "cpd_usd": 2830011353.81,
-    "cpd_usd_prev": 7210530445.2,
+    "cpd_usd_prev": 8351926029.7,
     "pases_cauciones": 2820748677.84,
-    "pases_cauciones_prev": 3343090381.3,
+    "pases_cauciones_prev": 7044015213.64,
     "money_market": 1730000000.0,
-    "money_market_prev": 3934000000.0,
+    "money_market_prev": 2809000000.0,
     "titulos_publicos": 873908072.0,
-    "titulos_publicos_prev": 2059381481.0,
+    "titulos_publicos_prev": 1412885592.0,
     "obligaciones_neg": 912677183.5,
-    "obligaciones_neg_prev": 572535567.0,
+    "obligaciones_neg_prev": 568331399.0,
     "fideicomisos": 1286455048.24,
-    "fideicomisos_prev": 1535304720.12,
+    "fideicomisos_prev": 1734018512.13,
     "titulo_provincial": 410802312.0,
-    "titulo_provincial_prev": 412763524.0,
+    "titulo_provincial_prev": 417907468.0,
     "tp_det": [
       {
         "nombre": "Lecap S30N6",
         "total": 243753182.0,
-        "total_prev": 648398130.0,
+        "total_prev": null,
         "cierre": 1.2188,
         "cantidad": 200000000.0
       },
       {
         "nombre": "TMG28 - Bono del Tesoro Nacional",
         "total": 630154890.0,
-        "total_prev": 874337216.0,
+        "total_prev": 875293672.0,
         "cierre": 1.0503,
         "cantidad": 600000000.0
       }
@@ -64,14 +64,14 @@
       {
         "nombre": "LR8AO - ON Laboratorios Richmond Serie 8 Clase A",
         "total": 328748679.0,
-        "total_prev": 311155812.0,
+        "total_prev": 306732564.0,
         "cierre": 1.0958,
         "cantidad": 300000000.0
       },
       {
         "nombre": "MTC3O - ON Mastellone Clase 3",
         "total": 257860037.5,
-        "total_prev": 261379755.0,
+        "total_prev": 261598835.0,
         "cierre": 1.0314,
         "cantidad": 250000000.0
       },
@@ -87,14 +87,14 @@
       {
         "nombre": "CQ08A - VD FF CENTROCARD CREDITOS 8 CL.A $",
         "total": 202385670.0,
-        "total_prev": 135691347.5,
+        "total_prev": 136092535.0,
         "cierre": 0.8095,
         "cantidad": 250000000.0
       },
       {
         "nombre": "FF AMFAyS S49 Clase A",
         "total": 20410079.0,
-        "total_prev": 487063.0,
+        "total_prev": null,
         "cierre": 0.2041,
         "cantidad": 100000000.0
       },
@@ -115,28 +115,28 @@
       {
         "nombre": "MY51B - VD FF AMFAYS Serie 51 Clase B",
         "total": 83154053.56,
-        "total_prev": 91157441.39,
+        "total_prev": 91496075.3,
         "cierre": 1.1002,
         "cantidad": 75584213.0
       },
       {
         "nombre": "MY51C - VD FF AMFAYS Serie 51 Clase C",
         "total": 182318659.54,
-        "total_prev": 199210756.8,
+        "total_prev": 200436847.62,
         "cierre": 1.0338,
         "cantidad": 176363163.0
       },
       {
         "nombre": "MY52B - FF AMFAYS 52 CL.B $",
         "total": 60548012.88,
-        "total_prev": 65360476.11,
+        "total_prev": 65512194.75,
         "cierre": 0.9515,
         "cantidad": 63635566.0
       },
       {
         "nombre": "MY52C - FF AMFAYS 52 CL.C $",
         "total": 129718319.46,
-        "total_prev": 137358806.99,
+        "total_prev": 138857508.13,
         "cierre": 0.8736,
         "cantidad": 148482986.0
       }
@@ -145,7 +145,7 @@
       {
         "nombre": "PBA27 - Letra de la Provincia de Buenos Aires Vto 30/04/27",
         "total": 410802312.0,
-        "total_prev": 412763524.0,
+        "total_prev": 417907468.0,
         "cierre": 1.027,
         "cantidad": 400000000.0
       }
@@ -199,45 +199,45 @@
   "cuotapartes": {
     "A": {
       "vcp": 1482.872,
-      "vcp_prev": 1578.293,
+      "vcp_prev": 1581.075,
       "vcp_abril": null,
       "vcp_dic": null,
       "saldo_cp": 4224208857,
       "inversion": 6263961036,
-      "inversion_prev": 6250853959,
-      "saldo_cp_prev": 3960515544,
+      "inversion_prev": 5948533091,
+      "saldo_cp_prev": 3762334545,
       "ingresos_hoy": 18804961,
       "egresos_hoy": 5745000,
-      "ingresos_prev": 57987936,
-      "egresos_prev": 96205459
+      "ingresos_prev": 5231068,
+      "egresos_prev": 318570090
     },
     "B": {
       "vcp": 1776.878,
-      "vcp_prev": 1891.223,
+      "vcp_prev": 1894.557,
       "vcp_abril": null,
       "vcp_dic": null,
       "saldo_cp": 4922043431,
       "inversion": 8745870688,
-      "inversion_prev": 9812595861,
-      "saldo_cp_prev": 5188492241,
+      "inversion_prev": 10344894295,
+      "saldo_cp_prev": 5460323598,
       "ingresos_hoy": 458455324,
       "egresos_hoy": 0,
-      "ingresos_prev": 0,
-      "egresos_prev": 141807581
+      "ingresos_prev": 515000000,
+      "egresos_prev": 0
     },
     "C": {
       "vcp": 1790.075,
-      "vcp_prev": 1905.268,
+      "vcp_prev": 1908.626,
       "vcp_abril": null,
       "vcp_dic": null,
       "saldo_cp": 26541763134,
       "inversion": 47511746643,
-      "inversion_prev": 70760673523,
-      "saldo_cp_prev": 37139485638,
+      "inversion_prev": 75244406806,
+      "saldo_cp_prev": 39423337419,
       "ingresos_hoy": 1000000000,
       "egresos_hoy": 0,
-      "ingresos_prev": 0,
-      "egresos_prev": 0
+      "ingresos_prev": 4459018890,
+      "egresos_prev": 100000000
     }
   },
   "cuotapartistas_ext": [
@@ -2234,11 +2234,6 @@
   ],
   "cpd_vencimientos": [
     {
-      "fecha": "01/12",
-      "dia": "Mar",
-      "monto": 274417124
-    },
-    {
       "fecha": "02/12",
       "dia": "Mié",
       "monto": 82215141
@@ -2307,44 +2302,49 @@
       "fecha": "23/12",
       "dia": "Mié",
       "monto": 420091139
+    },
+    {
+      "fecha": "28/12",
+      "dia": "Lun",
+      "monto": 137956978
     }
   ],
   "atribucion": {
-    "delta_total": 6.4045,
-    "pn_prev": 86824127179,
+    "delta_total": 6.0747,
+    "pn_prev": 91537841596,
     "items": [
       {
         "n": "Resultado Títulos Públicos en $",
         "t": "Precio",
-        "bps": 1.4494,
+        "bps": 1.3748,
         "dp": 12.5843,
         "det": "Código 4000000000000000001"
       },
       {
         "n": "Diferencia de Cotizacion US3",
         "t": "Precio",
-        "bps": 0.0614,
+        "bps": 0.0583,
         "dp": 0.5333,
         "det": "Código 4000000000000000009"
       },
       {
         "n": "Resultado Cheque Pago diferido US3",
         "t": "Devengo",
-        "bps": 0.0683,
+        "bps": 0.0647,
         "dp": 0.5926,
         "det": "Código 4000000000000000010"
       },
       {
         "n": "Resultado de Operacion Futuro",
         "t": "MTM",
-        "bps": 0.0986,
+        "bps": 0.0936,
         "dp": 0.8565,
         "det": "Código 4000000000000000013"
       },
       {
         "n": "Gastos por negociación de Cheque de Pago Diferido",
         "t": "Costo",
-        "bps": -0.01,
+        "bps": -0.0095,
         "dp": -0.0868,
         "det": "Código 4001001000000000013"
       },
@@ -2365,7 +2365,7 @@
       {
         "n": "Honorarios de Administración",
         "t": "Costo",
-        "bps": -0.5143,
+        "bps": -0.4878,
         "dp": -4.4652,
         "det": "Código 4001002001000000000"
       },
@@ -2379,7 +2379,7 @@
       {
         "n": "Resultado Cheques de Pago Diferido",
         "t": "Devengo",
-        "bps": 4.873,
+        "bps": 4.6221,
         "dp": 42.3094,
         "det": "Código 4002001000000000017"
       },
@@ -2393,14 +2393,14 @@
       {
         "n": "Resultado por venta Cheques",
         "t": "Devengo",
-        "bps": 0.2212,
+        "bps": 0.2098,
         "dp": 1.9205,
         "det": "Código 4002001000000000021"
       },
       {
         "n": "Intereses Pase",
         "t": "Devengo",
-        "bps": 0.0735,
+        "bps": 0.0697,
         "dp": 0.6379,
         "det": "Código 4002001000000000022"
       },
@@ -2414,28 +2414,28 @@
       {
         "n": "Resultado por Tenencia Títulos Provinciales",
         "t": "Precio",
-        "bps": -0.0224,
+        "bps": -0.0212,
         "dp": -0.1942,
         "det": "Código 4002001004000000013"
       },
       {
         "n": "Gastos Soc. Depositaria",
         "t": "Costo",
-        "bps": -0.0482,
+        "bps": -0.0457,
         "dp": -0.4182,
         "det": "Neto de 4 cuenta(s)"
       },
       {
         "n": "Money Market (FCI)",
         "t": "Devengo",
-        "bps": 0.1402,
+        "bps": 0.133,
         "dp": 1.2175,
         "det": "Neto de 2 cuenta(s)"
       },
       {
         "n": "Residual / ajustes contables",
         "t": "Otros",
-        "bps": 0.0136,
+        "bps": 0.0129,
         "dp": null,
         "det": "Diferencia entre RESULTADOS total y cuentas desagregadas"
       }
