@@ -1,0 +1,5974 @@
+{
+  "meta": {
+    "fecha_actual": "03/12/2026",
+    "fecha_anterior": "02/12/2026",
+    "duration_dias": 33.0,
+    "participes": 3
+  },
+  "patrimonial": {
+    "activo_total": 93914607283.99,
+    "activo_total_prev": 92502023043.16,
+    "pasivo_total": -4462011763.24,
+    "pasivo_total_prev": -1655263526.27,
+    "patrimonio_neto": 89452595520.75,
+    "patrimonio_neto_prev": 90846759516.89,
+    "creditos_totales": 2175153567.24,
+    "creditos_totales_prev": 2161359636.86,
+    "liquidez_corriente": 21.0,
+    "pct_pyme": 80.97,
+    "liquidez_efectiva": -2269123954.87
+  },
+  "balance_detalle": {
+    "provisiones": -14600486.72,
+    "prov_depositaria": -847202.34,
+    "prov_gerente": -12502985.8,
+    "prov_gastos": -1250298.58,
+    "rescates": -1502382884.73,
+    "prevision_incobrables": -539265461.18,
+    "deudas_pesos": -2126537864.56
+  },
+  "cartera": {
+    "cpd_pesos": 76743467849,
+    "cpd_pesos_prev": 79189657164,
+    "cpd_usd": 7506826550.99,
+    "cpd_usd_prev": 8645817397.92,
+    "pases_cauciones": 4370476962.91,
+    "pases_cauciones_prev": 344323491.08,
+    "money_market": 5584000000.0,
+    "money_market_prev": 7819000000.0,
+    "titulos_publicos": 1619327349.0,
+    "titulos_publicos_prev": 1410017008.0,
+    "obligaciones_neg": 568589860.5,
+    "obligaciones_neg_prev": 568742419.5,
+    "fideicomisos": 1735357382.9,
+    "fideicomisos_prev": 1735318503.22,
+    "titulo_provincial": 415708388.0,
+    "titulo_provincial_prev": 414786148.0,
+    "tp_det": [
+      {
+        "nombre": "S29E7 - Lecap Vto 29/01/27",
+        "total": 751702917.0,
+        "total_prev": 537230640.0,
+        "cierre": 1.0739,
+        "cantidad": 700000000.0
+      },
+      {
+        "nombre": "TMG28 - Bono del Tesoro Nacional",
+        "total": 867624432.0,
+        "total_prev": 872786368.0,
+        "cierre": 1.0845,
+        "cantidad": 800000000.0
+      }
+    ],
+    "on_det": [
+      {
+        "nombre": "LR8AO - ON Laboratorios Richmond Serie 8 Clase A",
+        "total": 308700483.0,
+        "total_prev": 308521977.0,
+        "cierre": 1.029,
+        "cantidad": 300000000.0
+      },
+      {
+        "nombre": "MTC3O - ON Mastellone Clase 3",
+        "total": 259889377.5,
+        "total_prev": 260220442.5,
+        "cierre": 1.0396,
+        "cantidad": 250000000.0
+      }
+    ],
+    "ff_det": [
+      {
+        "nombre": "BD01R - VD FF BST LEASING PYMES 1 CL.A $ Vto 22/06/2028",
+        "total": 194770992.0,
+        "total_prev": 194770992.0,
+        "cierre": 1.0,
+        "cantidad": 194770992.0
+      },
+      {
+        "nombre": "CQ08A - VD FF CENTROCARD CREDITOS 8 CL.A $",
+        "total": 136231282.5,
+        "total_prev": 136211260.0,
+        "cierre": 0.5449,
+        "cantidad": 250000000.0
+      },
+      {
+        "nombre": "GE05A - VDF Grancoop 5 Clase A",
+        "total": 254178126.0,
+        "total_prev": 254107920.0,
+        "cierre": 0.8473,
+        "cantidad": 300000000.0
+      },
+      {
+        "nombre": "MY50B - VD FF AMFAYS S.50 CL.B $",
+        "total": 157197176.34,
+        "total_prev": 157119232.47,
+        "cierre": 1.5417,
+        "cantidad": 101962042.0
+      },
+      {
+        "nombre": "MY50C - VD FF AMFAYS S.50 CL.C $",
+        "total": 497064956.7,
+        "total_prev": 497064956.7,
+        "cierre": 1.3,
+        "cantidad": 382357659.0
+      },
+      {
+        "nombre": "MY51B - VD FF AMFAYS Serie 51 Clase B",
+        "total": 91612644.29,
+        "total_prev": 91600123.77,
+        "cierre": 1.2121,
+        "cantidad": 75584213.0
+      },
+      {
+        "nombre": "MY51C - VD FF AMFAYS Serie 51 Clase C",
+        "total": 200614798.05,
+        "total_prev": 200432657.23,
+        "cierre": 1.1375,
+        "cantidad": 176363163.0
+      },
+      {
+        "nombre": "MY52B - FF AMFAYS 52 CL.B $",
+        "total": 65645256.08,
+        "total_prev": 65614940.1,
+        "cierre": 1.0316,
+        "cantidad": 63635566.0
+      },
+      {
+        "nombre": "MY52C - FF AMFAYS 52 CL.C $",
+        "total": 138042150.93,
+        "total_prev": 138396420.94,
+        "cierre": 0.9297,
+        "cantidad": 148482986.0
+      }
+    ],
+    "prov_det": [
+      {
+        "nombre": "PBA27 - Letra de la Provincia de Buenos Aires Vto 30/04/27",
+        "total": 415708388.0,
+        "total_prev": 414786148.0,
+        "cierre": 1.0393,
+        "cantidad": 400000000.0
+      }
+    ],
+    "money_market_det": [
+      {
+        "nombre": "FCI IEB Ahorro - Clase E",
+        "total": 5584000000.0,
+        "total_prev": null,
+        "cierre": 13.4871
+      }
+    ]
+  },
+  "futuros": [
+    {
+      "contrato": "Fut Rofex DLR012027",
+      "cantidad": -120000.0,
+      "cierre": 1674.0,
+      "total_hoy": -200880000.0,
+      "total_prev": null
+    },
+    {
+      "contrato": "Fut Rofex DLR022027",
+      "cantidad": -833000.0,
+      "cierre": 1707.0,
+      "total_hoy": -1421931000.0,
+      "total_prev": null
+    },
+    {
+      "contrato": "Fut Rofex DLR032027",
+      "cantidad": -725000.0,
+      "cierre": 1745.0,
+      "total_hoy": -1265125000.0,
+      "total_prev": null
+    },
+    {
+      "contrato": "Fut Rofex DLR042027",
+      "cantidad": -1800000.0,
+      "cierre": 1782.0,
+      "total_hoy": -3207600000.0,
+      "total_prev": null
+    },
+    {
+      "contrato": "Fut Rofex DLR122026",
+      "cantidad": -1023000.0,
+      "cierre": 1640.0,
+      "total_hoy": -1677720000.0,
+      "total_prev": null
+    }
+  ],
+  "cuotapartes": {
+    "A": {
+      "vcp": 1582.953,
+      "vcp_prev": 1582.953,
+      "vcp_abril": null,
+      "vcp_dic": null,
+      "saldo_cp": 3829859616,
+      "inversion": 5989966932,
+      "inversion_prev": 5989966932,
+      "saldo_cp_prev": 3784045977,
+      "ingresos_hoy": 72549334,
+      "egresos_hoy": 0,
+      "ingresos_prev": 94368177,
+      "egresos_prev": 60000000
+    },
+    "B": {
+      "vcp": 1896.807,
+      "vcp_prev": 1896.807,
+      "vcp_abril": null,
+      "vcp_dic": null,
+      "saldo_cp": 5314152392,
+      "inversion": 10079921457,
+      "inversion_prev": 10079921457,
+      "saldo_cp_prev": 5314152392,
+      "ingresos_hoy": 0,
+      "egresos_hoy": 0,
+      "ingresos_prev": 0,
+      "egresos_prev": 277258565
+    },
+    "C": {
+      "vcp": 1910.893,
+      "vcp_prev": 1910.893,
+      "vcp_abril": null,
+      "vcp_dic": null,
+      "saldo_cp": 38345983398,
+      "inversion": 74776864704,
+      "inversion_prev": 74776864704,
+      "saldo_cp_prev": 39131895247,
+      "ingresos_hoy": 0,
+      "egresos_hoy": 1502382885,
+      "ingresos_prev": 0,
+      "egresos_prev": 556914807
+    }
+  },
+  "cuotapartistas_ext": [
+    {
+      "nombre": "ZOFINGEN SECURITIES",
+      "clase": "C",
+      "inversion": 3249195834,
+      "cuotapartes": 1700354669
+    },
+    {
+      "nombre": "BANCO DE LA CIUDAD DE BUENOS AIRES",
+      "clase": "C",
+      "inversion": 5975480695,
+      "cuotapartes": 3127061900
+    },
+    {
+      "nombre": "ALYCBUR",
+      "clase": "C",
+      "inversion": 1397550661,
+      "cuotapartes": 731359977
+    },
+    {
+      "nombre": "BANCO DE SAN JUAN SA ( ACDI )",
+      "clase": "C",
+      "inversion": 3217783297,
+      "cuotapartes": 1683916000
+    },
+    {
+      "nombre": "BANCO DE SANTA CRUZ SA",
+      "clase": "C",
+      "inversion": 555595518,
+      "cuotapartes": 290751768
+    },
+    {
+      "nombre": "ALYCBUR",
+      "clase": "A",
+      "inversion": 68560000,
+      "cuotapartes": 43311456
+    },
+    {
+      "nombre": "ALYCBUR",
+      "clase": "B",
+      "inversion": 146695337,
+      "cuotapartes": 77338041
+    }
+  ],
+  "libradores": [
+    {
+      "nombre": "SES SA",
+      "monto": 3274315970,
+      "tasa_prom": 37.56,
+      "pct_vp": 3.6604,
+      "n_cheques": 14
+    },
+    {
+      "nombre": "SIGMA AGRO S.A.",
+      "monto": 3045627868,
+      "tasa_prom": 30.0,
+      "pct_vp": 3.4047,
+      "n_cheques": 35
+    },
+    {
+      "nombre": "FIDEICOMISO DORREGO Y LIBERTADOR",
+      "monto": 2799804677,
+      "tasa_prom": 9.0,
+      "pct_vp": 3.1299,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "LIPSA SRL",
+      "monto": 2195092761,
+      "tasa_prom": 30.33,
+      "pct_vp": 2.4539,
+      "n_cheques": 13
+    },
+    {
+      "nombre": "AESA ASEO Y ECOLOGIA SA",
+      "monto": 2064530014,
+      "tasa_prom": 30.0,
+      "pct_vp": 2.308,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ESPECIALIDADES AGROPECUARIAS S.A.",
+      "monto": 2007947554,
+      "tasa_prom": 17.37,
+      "pct_vp": 2.2447,
+      "n_cheques": 98
+    },
+    {
+      "nombre": "A M F A Y S ASOCIACION MUTUAL",
+      "monto": 1884908605,
+      "tasa_prom": 34.31,
+      "pct_vp": 2.1072,
+      "n_cheques": 20
+    },
+    {
+      "nombre": "COM & LOG SA",
+      "monto": 1821184857,
+      "tasa_prom": 31.49,
+      "pct_vp": 2.0359,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "INTEGRA PYMES SGR",
+      "monto": 1703026312,
+      "tasa_prom": 29.45,
+      "pct_vp": 1.9038,
+      "n_cheques": 133
+    },
+    {
+      "nombre": "KOMPASS SRL",
+      "monto": 1514718848,
+      "tasa_prom": 32.63,
+      "pct_vp": 1.6933,
+      "n_cheques": 22
+    },
+    {
+      "nombre": "COOPERATIVA DE VIVIENDA CREDITO Y CONSUMO PARA EL DESARROLLO LIMITADA",
+      "monto": 1314669708,
+      "tasa_prom": 34.2,
+      "pct_vp": 1.4697,
+      "n_cheques": 12
+    },
+    {
+      "nombre": "Movil SGR",
+      "monto": 1276495361,
+      "tasa_prom": 28.83,
+      "pct_vp": 1.427,
+      "n_cheques": 41
+    },
+    {
+      "nombre": "SUPERLIGA PROFESIONAL DEL FUTBOL ARGENTINO ASOCIACION CIVIL",
+      "monto": 1247864605,
+      "tasa_prom": 33.0,
+      "pct_vp": 1.395,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "TEXTUM SA",
+      "monto": 1178589418,
+      "tasa_prom": 32.54,
+      "pct_vp": 1.3176,
+      "n_cheques": 88
+    },
+    {
+      "nombre": "COOPERATIVA DE TABACALEROS DE JUJUY LTDA",
+      "monto": 1077811756,
+      "tasa_prom": 9.39,
+      "pct_vp": 1.2049,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "DREAMCO S. A.",
+      "monto": 1069765330,
+      "tasa_prom": 29.55,
+      "pct_vp": 1.1959,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "WTS DEL SUR SRL",
+      "monto": 1018355935,
+      "tasa_prom": 32.81,
+      "pct_vp": 1.1384,
+      "n_cheques": 20
+    },
+    {
+      "nombre": "DE LA COSTA SRL",
+      "monto": 998240110,
+      "tasa_prom": 34.0,
+      "pct_vp": 1.1159,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "SERVICIOS VERTUA S.A.",
+      "monto": 975894182,
+      "tasa_prom": 31.5,
+      "pct_vp": 1.091,
+      "n_cheques": 25
+    },
+    {
+      "nombre": "LA MANTOVANA DE SERVICIOS GENERALES SA",
+      "monto": 871679378,
+      "tasa_prom": 18.0,
+      "pct_vp": 0.9745,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GPV SA",
+      "monto": 842246716,
+      "tasa_prom": 28.0,
+      "pct_vp": 0.9416,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "VITALCAN S.A.",
+      "monto": 798587648,
+      "tasa_prom": 34.75,
+      "pct_vp": 0.8927,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "Agroaval S.G.R.",
+      "monto": 771507090,
+      "tasa_prom": 29.49,
+      "pct_vp": 0.8625,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "INAP S R L",
+      "monto": 751397076,
+      "tasa_prom": 31.84,
+      "pct_vp": 0.84,
+      "n_cheques": 11
+    },
+    {
+      "nombre": "SERVICIOS L&A SRL",
+      "monto": 750830334,
+      "tasa_prom": 32.19,
+      "pct_vp": 0.8394,
+      "n_cheques": 12
+    },
+    {
+      "nombre": "CELULOSA CAMPANA SA",
+      "monto": 737761756,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.8248,
+      "n_cheques": 53
+    },
+    {
+      "nombre": "CLUB ATLETICO VELEZ SARSFIELD ASOCIACION CIVIL",
+      "monto": 727848981,
+      "tasa_prom": 32.5,
+      "pct_vp": 0.8137,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "COARD S A",
+      "monto": 722409955,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.8076,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DEL TURISTA SOCIEDAD ANONIMA COMERCIAL E INDUSTRIAL",
+      "monto": 666187592,
+      "tasa_prom": 8.0,
+      "pct_vp": 0.7447,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SERVICIOS DE PRODUCCIONES ARTISTICAS SRL",
+      "monto": 657677650,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.7352,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "ACINDAR PYMES SGR",
+      "monto": 621278335,
+      "tasa_prom": 27.84,
+      "pct_vp": 0.6945,
+      "n_cheques": 46
+    },
+    {
+      "nombre": "TARJETA NARANJA SA",
+      "monto": 608500560,
+      "tasa_prom": 27.24,
+      "pct_vp": 0.6802,
+      "n_cheques": 105
+    },
+    {
+      "nombre": "TREND SGR",
+      "monto": 590660340,
+      "tasa_prom": 28.74,
+      "pct_vp": 0.6603,
+      "n_cheques": 54
+    },
+    {
+      "nombre": "BSP LARTI SA",
+      "monto": 590219544,
+      "tasa_prom": 8.46,
+      "pct_vp": 0.6598,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "LAROCCA NEUMATICOS S A",
+      "monto": 574209684,
+      "tasa_prom": 30.52,
+      "pct_vp": 0.6419,
+      "n_cheques": 12
+    },
+    {
+      "nombre": "Fidus S.G.R.",
+      "monto": 571824572,
+      "tasa_prom": 29.97,
+      "pct_vp": 0.6392,
+      "n_cheques": 34
+    },
+    {
+      "nombre": "S.E.S. S.A. - CONSTRUERE INGENIERIA S.A.",
+      "monto": 560591518,
+      "tasa_prom": 38.0,
+      "pct_vp": 0.6267,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "AVAL AR SGR",
+      "monto": 550397014,
+      "tasa_prom": 29.41,
+      "pct_vp": 0.6153,
+      "n_cheques": 15
+    },
+    {
+      "nombre": "VICTORIO PODESTA Y CIA S.A.",
+      "monto": 523771250,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.5855,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DRACONIS S.A.",
+      "monto": 495538353,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.554,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "Vinculos S.G.R.",
+      "monto": 492570438,
+      "tasa_prom": 28.48,
+      "pct_vp": 0.5506,
+      "n_cheques": 26
+    },
+    {
+      "nombre": "SION S A",
+      "monto": 479684992,
+      "tasa_prom": 32.56,
+      "pct_vp": 0.5362,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "LAGAVULIN S.A.",
+      "monto": 473103840,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.5289,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ANJOR SA",
+      "monto": 469276838,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.5246,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "ARCANGEL MAGGIO",
+      "monto": 463423548,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.5181,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "Union S.G.R.",
+      "monto": 462852995,
+      "tasa_prom": 28.63,
+      "pct_vp": 0.5174,
+      "n_cheques": 20
+    },
+    {
+      "nombre": "FGF TRAPANI",
+      "monto": 438227730,
+      "tasa_prom": 29.34,
+      "pct_vp": 0.4899,
+      "n_cheques": 9
+    },
+    {
+      "nombre": "ALBENS SA",
+      "monto": 429401338,
+      "tasa_prom": 30.95,
+      "pct_vp": 0.48,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "CONO SA",
+      "monto": 422846015,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.4727,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "CONAVAL SGR",
+      "monto": 420098227,
+      "tasa_prom": 28.68,
+      "pct_vp": 0.4696,
+      "n_cheques": 27
+    },
+    {
+      "nombre": "LOS GROBO SGR",
+      "monto": 392238896,
+      "tasa_prom": 27.85,
+      "pct_vp": 0.4385,
+      "n_cheques": 39
+    },
+    {
+      "nombre": "PAY PER TIC SA",
+      "monto": 382880574,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.428,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "INDUSTRIAS ERCA S A",
+      "monto": 378985368,
+      "tasa_prom": 29.38,
+      "pct_vp": 0.4237,
+      "n_cheques": 15
+    },
+    {
+      "nombre": "REMOLQUES OMBU S.A",
+      "monto": 378646535,
+      "tasa_prom": 30.82,
+      "pct_vp": 0.4233,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "GRUB SA",
+      "monto": 370927395,
+      "tasa_prom": 18.0,
+      "pct_vp": 0.4147,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PAMPA VIDA S.R.L.",
+      "monto": 355549601,
+      "tasa_prom": 34.75,
+      "pct_vp": 0.3975,
+      "n_cheques": 115
+    },
+    {
+      "nombre": "AMOROSO COPELLO MARCOS",
+      "monto": 349540370,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.3908,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "Neuquén Pymes S.G.R.",
+      "monto": 347961509,
+      "tasa_prom": 28.92,
+      "pct_vp": 0.389,
+      "n_cheques": 29
+    },
+    {
+      "nombre": "AGROSERVICIOS SRL",
+      "monto": 344706943,
+      "tasa_prom": 30.13,
+      "pct_vp": 0.3854,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "NVX SAS",
+      "monto": 339428173,
+      "tasa_prom": 33.12,
+      "pct_vp": 0.3795,
+      "n_cheques": 17
+    },
+    {
+      "nombre": "YAGUA COLI S.A.",
+      "monto": 321196135,
+      "tasa_prom": 30.81,
+      "pct_vp": 0.3591,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "DROG SRL",
+      "monto": 318289282,
+      "tasa_prom": 34.34,
+      "pct_vp": 0.3558,
+      "n_cheques": 96
+    },
+    {
+      "nombre": "MERANOL SACI",
+      "monto": 315943150,
+      "tasa_prom": 7.0,
+      "pct_vp": 0.3532,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PUNTO PACK SRL",
+      "monto": 294188905,
+      "tasa_prom": 8.0,
+      "pct_vp": 0.3289,
+      "n_cheques": 10
+    },
+    {
+      "nombre": "PLANJAR ALEXIS DANIEL",
+      "monto": 293215575,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.3278,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "SALAZAR ANGEL HUMBERTO",
+      "monto": 290940050,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.3252,
+      "n_cheques": 9
+    },
+    {
+      "nombre": "AGRONASAJA SRL",
+      "monto": 286014970,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.3197,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "TALLERES METALURGICOS CRUCIANELLI SA",
+      "monto": 281807359,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.315,
+      "n_cheques": 17
+    },
+    {
+      "nombre": "AGUA Y SANEAMIENTOS ARGENTINOS",
+      "monto": 278635409,
+      "tasa_prom": 28.0,
+      "pct_vp": 0.3115,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "JACK CARS S.A",
+      "monto": 268299879,
+      "tasa_prom": 32.19,
+      "pct_vp": 0.2999,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "MC LASER SRL",
+      "monto": 261631855,
+      "tasa_prom": 35.37,
+      "pct_vp": 0.2925,
+      "n_cheques": 11
+    },
+    {
+      "nombre": "POTENCIAR SGR",
+      "monto": 258852703,
+      "tasa_prom": 27.7,
+      "pct_vp": 0.2894,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "CUYO AVAL SGR",
+      "monto": 243178019,
+      "tasa_prom": 30.49,
+      "pct_vp": 0.2719,
+      "n_cheques": 19
+    },
+    {
+      "nombre": "CABAÑA LA VERDE SA",
+      "monto": 237716661,
+      "tasa_prom": 7.0,
+      "pct_vp": 0.2657,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "SOLIDUM SGR",
+      "monto": 230660657,
+      "tasa_prom": 28.7,
+      "pct_vp": 0.2579,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "SES SA CONSTRUERE INGENIERIA SA SARMIENTO - UTE",
+      "monto": 229652733,
+      "tasa_prom": 38.0,
+      "pct_vp": 0.2567,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GOBIERNO DE LA CUIDAD DE BUENOS AIRES",
+      "monto": 218109955,
+      "tasa_prom": 27.89,
+      "pct_vp": 0.2438,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "NEUMATICOS NUÑEZ SRL",
+      "monto": 212010318,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.237,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "OLEOHIDRAULICA CASTRO SRL",
+      "monto": 206647893,
+      "tasa_prom": 34.47,
+      "pct_vp": 0.231,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "CEIBO CREDITOS S.A.",
+      "monto": 196211382,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.2193,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "RUTA SUR TRUCKS SA",
+      "monto": 194979936,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.218,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "QUIMICA ROS I C SA",
+      "monto": 185232536,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.2071,
+      "n_cheques": 11
+    },
+    {
+      "nombre": "MILLS S.G.R.",
+      "monto": 185211330,
+      "tasa_prom": 28.66,
+      "pct_vp": 0.207,
+      "n_cheques": 17
+    },
+    {
+      "nombre": "COPRAS SRL",
+      "monto": 164216503,
+      "tasa_prom": 30.99,
+      "pct_vp": 0.1836,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "TEVECOA SRL",
+      "monto": 160586812,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.1795,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "INNOVA S.G.R.",
+      "monto": 158059977,
+      "tasa_prom": 28.0,
+      "pct_vp": 0.1767,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GASSIEBAYLE MARTA EMILIA",
+      "monto": 156727221,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.1752,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "OJEDA ARIEL RUBEN",
+      "monto": 154418060,
+      "tasa_prom": 31.35,
+      "pct_vp": 0.1726,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ESTABLECIMIENTO EL AMANECER SRL",
+      "monto": 154301551,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.1725,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "ANDREOLI SA",
+      "monto": 153195335,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.1713,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PLASTICOS IPAR S.R.L.",
+      "monto": 146264091,
+      "tasa_prom": 30.94,
+      "pct_vp": 0.1635,
+      "n_cheques": 15
+    },
+    {
+      "nombre": "S A BUCCOLINI C I F I A",
+      "monto": 145810918,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.163,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "BIONEFRO SRL",
+      "monto": 143497232,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.1604,
+      "n_cheques": 10
+    },
+    {
+      "nombre": "BRANAGRO SA",
+      "monto": 143085558,
+      "tasa_prom": 7.0,
+      "pct_vp": 0.16,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CERROS SERVICIOS AGRICOLAS SA",
+      "monto": 143035699,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.1599,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "HORI RENTAL SA",
+      "monto": 142648736,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.1595,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AVAL FERTIL SGR",
+      "monto": 138732945,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.1551,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "CIMBRA SAS",
+      "monto": 138439316,
+      "tasa_prom": 32.67,
+      "pct_vp": 0.1548,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "JAUREGUI LORDA HERMANOS SA",
+      "monto": 137623622,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.1539,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "REDE OIL SAS",
+      "monto": 136588448,
+      "tasa_prom": 34.33,
+      "pct_vp": 0.1527,
+      "n_cheques": 51
+    },
+    {
+      "nombre": "LATINFISH & GRAINS SRL",
+      "monto": 127244737,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.1422,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "DORRONZORO HERMANOS DE ZULEMA ISABEL AGESTA Y JUAN ANTONIO DORRONZORO SOCIEDAD S",
+      "monto": 125736359,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.1406,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "Treater Neuquen S.A",
+      "monto": 123569645,
+      "tasa_prom": 32.5,
+      "pct_vp": 0.1381,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CRECER S.G.R.",
+      "monto": 122705352,
+      "tasa_prom": 28.36,
+      "pct_vp": 0.1372,
+      "n_cheques": 26
+    },
+    {
+      "nombre": "LE SYVAN S R L",
+      "monto": 121056845,
+      "tasa_prom": 33.35,
+      "pct_vp": 0.1353,
+      "n_cheques": 30
+    },
+    {
+      "nombre": "PAJIN MAQUINARIAS SA",
+      "monto": 120026416,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.1342,
+      "n_cheques": 13
+    },
+    {
+      "nombre": "STOCK DE CARNES",
+      "monto": 114136091,
+      "tasa_prom": 32.16,
+      "pct_vp": 0.1276,
+      "n_cheques": 14
+    },
+    {
+      "nombre": "HORIZON TRADING SA",
+      "monto": 113609976,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.127,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "THE CRAZY COW S.R.L.",
+      "monto": 113023085,
+      "tasa_prom": 10.0,
+      "pct_vp": 0.1263,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "DEMAGRO SRL",
+      "monto": 111091186,
+      "tasa_prom": 7.29,
+      "pct_vp": 0.1242,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "JLG SOLUCIONES SRL",
+      "monto": 110634571,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.1237,
+      "n_cheques": 11
+    },
+    {
+      "nombre": "MAGIC COLORS SA",
+      "monto": 109116102,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.122,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "PETROGUAZZ SA",
+      "monto": 107377311,
+      "tasa_prom": 35.0,
+      "pct_vp": 0.12,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SAF ARGENTINA SA",
+      "monto": 103310384,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.1155,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "DERENTAS SRL",
+      "monto": 101329936,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.1133,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "REDUCTO PATAGONICO SRL",
+      "monto": 99023332,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.1107,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LOSLOQUE SRL",
+      "monto": 97451038,
+      "tasa_prom": 35.0,
+      "pct_vp": 0.1089,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "TROTE SRL",
+      "monto": 97160246,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.1086,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "INT LOGISTIC SRL",
+      "monto": 96938626,
+      "tasa_prom": 30.69,
+      "pct_vp": 0.1084,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "BJACK SA",
+      "monto": 95674985,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.107,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MARKETVET SA",
+      "monto": 95087967,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.1063,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "COINCER SACIFA",
+      "monto": 95076850,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.1063,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ECOSUR BAHIA SOCIEDAD ANONIMA",
+      "monto": 94374871,
+      "tasa_prom": 32.7,
+      "pct_vp": 0.1055,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "TODO POLLO SRL",
+      "monto": 90616701,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.1013,
+      "n_cheques": 25
+    },
+    {
+      "nombre": "SAMPIETRO HNOS SA",
+      "monto": 88399160,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0988,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "SABACOR CEREALES SA",
+      "monto": 88354108,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0988,
+      "n_cheques": 12
+    },
+    {
+      "nombre": "COMBUSTIBLE RUTA 26 SA SA",
+      "monto": 87154207,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0974,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "REBENJUVE SRL",
+      "monto": 84653062,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0946,
+      "n_cheques": 10
+    },
+    {
+      "nombre": "FUENTES HOGAR SRL",
+      "monto": 84144793,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0941,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "REALICO AGROSOLUCIONES SRL",
+      "monto": 83756817,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0936,
+      "n_cheques": 16
+    },
+    {
+      "nombre": "COSECHAR SA",
+      "monto": 83613931,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0935,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "SAN BENITO SERVICIOS SRL",
+      "monto": 83410618,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0932,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "CAMPO MAS SRL",
+      "monto": 83403509,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0932,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DISTRIBUIDORA DE REPUESTOS Z SRL",
+      "monto": 81144576,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0907,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "CM COMBUSTIBLES SRL",
+      "monto": 80624094,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0901,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "SERVISUR SRL",
+      "monto": 80267968,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0897,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "CONFORT ANVE SA",
+      "monto": 78213499,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0874,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "SILVIA LOMBARDI SRL",
+      "monto": 78209828,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0874,
+      "n_cheques": 14
+    },
+    {
+      "nombre": "RAIZEN ARGENTINA S.A.U.",
+      "monto": 77831939,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.087,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GASTRONOMIA EN MOVIMIENTO SRL",
+      "monto": 77443244,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0866,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "GUSTAVO CANO NEUMATICOS SA",
+      "monto": 77426043,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0866,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "AMADEO S.R.L",
+      "monto": 77260181,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.0864,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "PAMISA SRL",
+      "monto": 77140383,
+      "tasa_prom": 31.8,
+      "pct_vp": 0.0862,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "DOSAM SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+      "monto": 77138755,
+      "tasa_prom": 33.51,
+      "pct_vp": 0.0862,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "GROBOCOPATEL HERMANOS SA",
+      "monto": 77014219,
+      "tasa_prom": 34.35,
+      "pct_vp": 0.0861,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "BUROMAHTIK SA",
+      "monto": 76237426,
+      "tasa_prom": 32.24,
+      "pct_vp": 0.0852,
+      "n_cheques": 15
+    },
+    {
+      "nombre": "COOPERATIVA DE ELECTRICIDAD Y AGUAS CORRIENTES DE GENERAL LEVALLE LIMITADA",
+      "monto": 76166026,
+      "tasa_prom": 34.15,
+      "pct_vp": 0.0851,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "VITIVINICOLA ROCAL SRL",
+      "monto": 74234280,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.083,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "MAROPOR SRL",
+      "monto": 73988528,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0827,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "LOGISTICA ZARTRUCK SA",
+      "monto": 72960234,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0816,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "JONFER S.R.L.",
+      "monto": 72386683,
+      "tasa_prom": 32.27,
+      "pct_vp": 0.0809,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "AGROPECUARIA LA CONCEPCION SA",
+      "monto": 70961755,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0793,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "SAMAN LUISA DEL CARMEN",
+      "monto": 70747843,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0791,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "INC SOCIEDAD ANONIMA",
+      "monto": 70746706,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0791,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DYNAMIS SRL",
+      "monto": 70732993,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0791,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "MULTITRAVEL SA",
+      "monto": 69954450,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0782,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "CALATRONI LEONARDO JAVIER",
+      "monto": 69825402,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0781,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "ASSERCA SRL",
+      "monto": 69208087,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0774,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "BUENA ONDA TELEVISORA COLOR SRL",
+      "monto": 69087193,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0772,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "TRANSPORTE ZAVIOLA",
+      "monto": 68162246,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0762,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "BOX OIL SRL",
+      "monto": 68065213,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0761,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "GRUPO MATT MDQ DISTRIBUCION Y LOGISTICA SA",
+      "monto": 67911384,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.0759,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "TOYOS CASIMIRO FELIX E HIJOS",
+      "monto": 67499620,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0755,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "PHILAGRO SA",
+      "monto": 65279627,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.073,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "MOBEL SOCIEDAD ANONIMA",
+      "monto": 64730772,
+      "tasa_prom": 36.0,
+      "pct_vp": 0.0724,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "DE LAS MISIONES S.A.",
+      "monto": 64693574,
+      "tasa_prom": 29.05,
+      "pct_vp": 0.0723,
+      "n_cheques": 27
+    },
+    {
+      "nombre": "LIMPOL SA",
+      "monto": 64302364,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0719,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AGRICOLA NOROESTE S R L",
+      "monto": 64134072,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0717,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "V Y V ALIMENTOS S.A.",
+      "monto": 62664222,
+      "tasa_prom": 33.12,
+      "pct_vp": 0.0701,
+      "n_cheques": 9
+    },
+    {
+      "nombre": "SHUSTER S.A.",
+      "monto": 62596579,
+      "tasa_prom": 33.63,
+      "pct_vp": 0.07,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "POLIMEROS EXPRESS SA",
+      "monto": 59796666,
+      "tasa_prom": 33.51,
+      "pct_vp": 0.0668,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "BERSAMP SA",
+      "monto": 58689182,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0656,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "GIANESE EDUARDO DANIEL",
+      "monto": 58521927,
+      "tasa_prom": 33.47,
+      "pct_vp": 0.0654,
+      "n_cheques": 10
+    },
+    {
+      "nombre": "COOPERATIVA AGRICOLA GANADERA DE JUSTINIANO POSSE LIMITADA",
+      "monto": 58497281,
+      "tasa_prom": 35.0,
+      "pct_vp": 0.0654,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "SERVICIOS Y PRODUCTOS PARA BEBIDAS REFRESCANTES SRL",
+      "monto": 57317606,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0641,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "LES SAS",
+      "monto": 57107801,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0638,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "AVERBUCH MIRTA ANA",
+      "monto": 56438770,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0631,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "CORTONA Y PAUTASSO SA",
+      "monto": 52199306,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0584,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "CENTRO BEBIDAS SRL",
+      "monto": 51927590,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0581,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "EL FIERRO SRL",
+      "monto": 51872173,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.058,
+      "n_cheques": 23
+    },
+    {
+      "nombre": "LW GROUP SRL",
+      "monto": 51744416,
+      "tasa_prom": 32.42,
+      "pct_vp": 0.0578,
+      "n_cheques": 18
+    },
+    {
+      "nombre": "NEW AMERICAN OIL SA",
+      "monto": 51732748,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0578,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "MANSAL SAS",
+      "monto": 51522150,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0576,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "LEIVA HERMANOS SA",
+      "monto": 50817618,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0568,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "HARVEST S.A.",
+      "monto": 50808428,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0568,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "METALFOR SA",
+      "monto": 50455781,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0564,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "MAQUIAGRO QUENUMA",
+      "monto": 50449666,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0564,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "PELLISA S.A.S.",
+      "monto": 50000000,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0559,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ULAN SRL",
+      "monto": 50000000,
+      "tasa_prom": 31.78,
+      "pct_vp": 0.0559,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "HOGAR TOTAL SA",
+      "monto": 49890184,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0558,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PAGOLA EDUARDO ANDRES",
+      "monto": 49883964,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0558,
+      "n_cheques": 11
+    },
+    {
+      "nombre": "RODRIGUEZ MARIA LAURA",
+      "monto": 49654347,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0555,
+      "n_cheques": 9
+    },
+    {
+      "nombre": "C P S COMUNICACIONES S.A.U.",
+      "monto": 49144177,
+      "tasa_prom": 45.61,
+      "pct_vp": 0.0549,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "FAXMAQ SA",
+      "monto": 49107512,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0549,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "FIDEICOMISO TERRAL AL MAR",
+      "monto": 49097536,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0549,
+      "n_cheques": 12
+    },
+    {
+      "nombre": "SEGURIDAD PRIVADA INTEGRAL SA",
+      "monto": 48701559,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0544,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "MAFER DISTRIBUIDORA SA",
+      "monto": 48697593,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0544,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "LOGICA CONSULTING GROUP SAU",
+      "monto": 48644890,
+      "tasa_prom": 31.96,
+      "pct_vp": 0.0544,
+      "n_cheques": 9
+    },
+    {
+      "nombre": "TRAMONTIN HERNAN ANDRES",
+      "monto": 48380748,
+      "tasa_prom": 32.36,
+      "pct_vp": 0.0541,
+      "n_cheques": 10
+    },
+    {
+      "nombre": "WALTER ELLENA SA",
+      "monto": 48309392,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.054,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MATIZ SA",
+      "monto": 47799979,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0534,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "METALURGICA DEL CENTRO SRL",
+      "monto": 47697754,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0533,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "RURAL CERES S A",
+      "monto": 47570966,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0532,
+      "n_cheques": 12
+    },
+    {
+      "nombre": "GENERAL ROCA GNC SRL",
+      "monto": 47098138,
+      "tasa_prom": 34.15,
+      "pct_vp": 0.0527,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "THE WATER COMPANY SRL",
+      "monto": 46256147,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0517,
+      "n_cheques": 20
+    },
+    {
+      "nombre": "SOMOS INTEGRA SRL",
+      "monto": 45948265,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0514,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "PEPSICO DE ARGE",
+      "monto": 45747501,
+      "tasa_prom": 40.0,
+      "pct_vp": 0.0511,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "CENTRO DE DIAGNOSTICO MOLECULAR S A",
+      "monto": 45701462,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0511,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "MECANIZADOS KOKE SRL",
+      "monto": 45660400,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.051,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "Transportes Gral Bartolome Mitre S R L",
+      "monto": 45359454,
+      "tasa_prom": 31.24,
+      "pct_vp": 0.0507,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "EDICIONES URANO S A",
+      "monto": 45297902,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0506,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ALT SA",
+      "monto": 45181299,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0505,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "RHS TECNOLOGIA EN CONSTRUCCIONES S.A.",
+      "monto": 45034312,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0503,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "PLUMA DE PATO SA",
+      "monto": 44548422,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0498,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MAX POLLO SRL",
+      "monto": 44451619,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0497,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "DROGUERIA GARZON SA",
+      "monto": 44319459,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0495,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "Argenpymes S.G.R.",
+      "monto": 43144907,
+      "tasa_prom": 35.0,
+      "pct_vp": 0.0482,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "NALDO LOMBARDI SA",
+      "monto": 43124941,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0482,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "CATTANEO EMMANUEL CESAR ANDRES",
+      "monto": 42894683,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.048,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "SECUAZ SRL",
+      "monto": 41746493,
+      "tasa_prom": 35.09,
+      "pct_vp": 0.0467,
+      "n_cheques": 16
+    },
+    {
+      "nombre": "STELLA ANTONIO",
+      "monto": 41606453,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0465,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "OSCAR PEMAN Y ASOCIADOS S.A.",
+      "monto": 40949280,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0458,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "SALUD RENAL S.A.",
+      "monto": 40536651,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0453,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "2020 ESTRATEGIAS SRL",
+      "monto": 40488275,
+      "tasa_prom": 32.51,
+      "pct_vp": 0.0453,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "NAVIC SRL",
+      "monto": 39762982,
+      "tasa_prom": 31.51,
+      "pct_vp": 0.0445,
+      "n_cheques": 9
+    },
+    {
+      "nombre": "PARDO S A",
+      "monto": 39751432,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0444,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "RICARDO VENTURINO SA",
+      "monto": 39460955,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0441,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "QUITRAL COM SA",
+      "monto": 39017473,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0436,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "IMPRECOM S.A.",
+      "monto": 38892440,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0435,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "AGROPECUARIA DEL OESTE SC A",
+      "monto": 38587865,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0431,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "GABETTA TOMAS",
+      "monto": 38528001,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0431,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "MARAL AGROPECUARIA SRL",
+      "monto": 38505513,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.043,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "DUCRI ARGENTINA SRL",
+      "monto": 38165238,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0427,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "FORTES CONSTRUCCIONES SA",
+      "monto": 37994422,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0425,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "DON ANTONIO COMBUSTIBLES SRL",
+      "monto": 37770752,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0422,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "CENTRO DE DIAGNOSTICO ECOGRAFICO SRL",
+      "monto": 37622033,
+      "tasa_prom": 31.66,
+      "pct_vp": 0.0421,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "LA CHAVENSE SA",
+      "monto": 37573886,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.042,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "C3 SUR SA",
+      "monto": 37314426,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.0417,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "RO KEE SAS",
+      "monto": 36451921,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0407,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "INDUSTRIAS MADERERAS HECIMOVIC S.A.",
+      "monto": 36289409,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0406,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "FATTORE GUSTAVO ATILIO",
+      "monto": 35416334,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0396,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "LAUKUQ SRL",
+      "monto": 35207746,
+      "tasa_prom": 33.97,
+      "pct_vp": 0.0394,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "TERRACOTA SA",
+      "monto": 35055758,
+      "tasa_prom": 33.97,
+      "pct_vp": 0.0392,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "DANIEL Y GABRIEL BARONI DE DANIELBARONI Y GABRIEL BARONI SH",
+      "monto": 35051536,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0392,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "BRAIDOT Y CIA SA",
+      "monto": 34853383,
+      "tasa_prom": 33.97,
+      "pct_vp": 0.039,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "ELVIRA JORGE DANIEL",
+      "monto": 34421421,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0385,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "FRISVA SOCIEDAD ANONIMA",
+      "monto": 34110347,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0381,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "FEDELTA SALUD SA",
+      "monto": 33717925,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0377,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "LAROCCA MINERIA SA",
+      "monto": 33507363,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.0375,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "BLUE TOP CLEANING SA",
+      "monto": 33380016,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0373,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "CASA MIA SRL",
+      "monto": 33167184,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0371,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "LUCIANA HOGAR SA",
+      "monto": 31838683,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0356,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "CDG TECNOLOGIA S.R.L.",
+      "monto": 31281497,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.035,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "DOGOR TRANSPORTE INTERNACIONAL SRL",
+      "monto": 30999946,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0347,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "CONSTRUCTORA ALMAJO NORTE SRL",
+      "monto": 30982546,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0346,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "DISTRIBUIDORA MILER SRL",
+      "monto": 30971226,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0346,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "IMPULSOS CREATIVOS SA",
+      "monto": 30715296,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0343,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "COOPERATIVA FEDERAL AGRICOLA GANADERA DE MARIA SUSANA LIMITADA",
+      "monto": 30331364,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0339,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "ELI SA",
+      "monto": 30068493,
+      "tasa_prom": 34.36,
+      "pct_vp": 0.0336,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ENERGIA CONTROLADA SRL",
+      "monto": 29645344,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0331,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "LEGADO AROZARENA S CAP I SECC IV",
+      "monto": 29213480,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0327,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "GUERRERO NATALIA ANDREA",
+      "monto": 29105314,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0325,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LAS DOS A SRL",
+      "monto": 29047972,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0325,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "AGREFERTAR SA",
+      "monto": 28991620,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0324,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "CONDE FERNANDO ARIEL",
+      "monto": 28623308,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.032,
+      "n_cheques": 9
+    },
+    {
+      "nombre": "PINTURAS SAN AGUSTIN SRL",
+      "monto": 28475688,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0318,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "GABRIEL E KELLY Y COMPANIA S.A.",
+      "monto": 28345798,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0317,
+      "n_cheques": 10
+    },
+    {
+      "nombre": "BILOROOM",
+      "monto": 28107788,
+      "tasa_prom": 32.53,
+      "pct_vp": 0.0314,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "NOVILLO SRL",
+      "monto": 28067148,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0314,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "DISTRIBUIDORA LEO SRL",
+      "monto": 27608734,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0309,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "NORLIT SRL",
+      "monto": 27416909,
+      "tasa_prom": 34.01,
+      "pct_vp": 0.0306,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "DIAZ VILLANUEVA RODRIGO",
+      "monto": 27096532,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0303,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SOUBELET ROBERTO MIGUEL",
+      "monto": 26995079,
+      "tasa_prom": 31.78,
+      "pct_vp": 0.0302,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "BRIDGE HYDROGEN S.A.",
+      "monto": 26976334,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0302,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "BEROLI SAS",
+      "monto": 26878187,
+      "tasa_prom": 29.23,
+      "pct_vp": 0.03,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "NUEVAS TIERRAS S.A.",
+      "monto": 26744353,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0299,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SORBA S.R.L.",
+      "monto": 25941013,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.029,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "BELCAGUY MARIA LUCIANA",
+      "monto": 25773842,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0288,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "CAMATS ROBERTO ANTONIO",
+      "monto": 25765825,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0288,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ARGENTINA GLOBAL SA",
+      "monto": 25276753,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0283,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "VEANSA SRL",
+      "monto": 25171885,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0281,
+      "n_cheques": 9
+    },
+    {
+      "nombre": "PODVERSICH JAVIER ORLANDO",
+      "monto": 24717971,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0276,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "MAGALLANES MIGUEL ANGEL",
+      "monto": 24645942,
+      "tasa_prom": 35.0,
+      "pct_vp": 0.0276,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "CARDOSO DANIEL ENRIQUE CARDOSO MARIA INES SALCEDO SUSANA MARIA CARDOSO ARIADNA",
+      "monto": 24398887,
+      "tasa_prom": 30.72,
+      "pct_vp": 0.0273,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "RAPOLA MARTIN GABRIEL",
+      "monto": 24286177,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0271,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PAÑOCO SA",
+      "monto": 24250198,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0271,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "KUCHEN BAZAR SRL",
+      "monto": 24031518,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0269,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "MJM INVERSIONES SA",
+      "monto": 24007550,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0268,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "TRANSTREINTA SA",
+      "monto": 23947134,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0268,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "KINGBERRY SA",
+      "monto": 23699999,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0265,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "TRANSPORTE HERNAN MIGLIORANZA SRL",
+      "monto": 23652765,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0264,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "YURITI SA",
+      "monto": 23472952,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0262,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ROMANO CARLOS GUSTAVO Y ROMANO ALEJANDRO IVAN SH",
+      "monto": 23380323,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0261,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "EMIDELIA SOLARI HNOS SACAF",
+      "monto": 23037483,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0258,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "JAKAS KOKIC IVANCICH Y CIA LTDA SA",
+      "monto": 22633650,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0253,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "AUTOVIA DEL MERCOSUR",
+      "monto": 22544189,
+      "tasa_prom": 31.95,
+      "pct_vp": 0.0252,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "SUPERMERCADOS MAYORISTAS YAGUAR SOCIEDAD ANONIMA",
+      "monto": 22034697,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0246,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AVAL FEDERAL S.G.R.",
+      "monto": 21787663,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0244,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "JOMALI SRL",
+      "monto": 21493185,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.024,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "GANUZA KARINA ANDREA",
+      "monto": 21470219,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.024,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "LUVIK SA",
+      "monto": 21205710,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0237,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "HRUZA DARIO ESTEBAN",
+      "monto": 21171142,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0237,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "IRRI AR AGRO SA",
+      "monto": 20992888,
+      "tasa_prom": 32.19,
+      "pct_vp": 0.0235,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "BAYIT EMPRESA CONSTRUCTORA SRL",
+      "monto": 20869408,
+      "tasa_prom": 31.31,
+      "pct_vp": 0.0233,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "VALLEJOS JOSE ANTONIO",
+      "monto": 20502027,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.0229,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "PUNA LAND SA",
+      "monto": 20077684,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0224,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ENTRENUTS SRL",
+      "monto": 19911898,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0223,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "EL SUPER HORMIGON SA",
+      "monto": 19901406,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0222,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "SANTORO CHRISTIAN GABRIEL",
+      "monto": 19756428,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0221,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GRUPO PETBA SA.",
+      "monto": 19622074,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.0219,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "EDUCACION POPULAR ASOCIACION CIVIL",
+      "monto": 19523604,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0218,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LA MORALEJA S.A.",
+      "monto": 19523417,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0218,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ULTRA VITALIS SA",
+      "monto": 19475466,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0218,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "INOVACROM CORDOBA SAS",
+      "monto": 19401548,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0217,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AGROPECUARIA LA MOROCHA S. R. L.",
+      "monto": 19201552,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0215,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "GARCIA BORGHES EDUARDO",
+      "monto": 19195600,
+      "tasa_prom": 32.77,
+      "pct_vp": 0.0215,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "GUALTALLARY SA",
+      "monto": 19195376,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0215,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MAXIMIA SA",
+      "monto": 19151560,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0214,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ESTANCIA LA PRADERA SA",
+      "monto": 19094886,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0213,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "MINERA ZLATO SRL",
+      "monto": 19057604,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0213,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "HUGO COLOMBO SA",
+      "monto": 18946803,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0212,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "JOSE ANTONIO ANDREU E HIJOS SA",
+      "monto": 18915097,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0211,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "AGROSERVICIOS ENTRE RIOS SRL",
+      "monto": 18848768,
+      "tasa_prom": 34.07,
+      "pct_vp": 0.0211,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ABASTO SAN GABRIEL SAS",
+      "monto": 18702416,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0209,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "LOS LALO SA",
+      "monto": 18667000,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0209,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TIENDANEXT SRL",
+      "monto": 18655098,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0209,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "INDUQUIMICA ARGENTINA SA",
+      "monto": 18595466,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0208,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "NELIO RAUL PIGNATTA Y CIA SA",
+      "monto": 18485149,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0207,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GOODENERGY SRL",
+      "monto": 18256985,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0204,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "ITALPER SA",
+      "monto": 18243069,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0204,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "MACUGLIA MIGUEL ANGEL",
+      "monto": 18124951,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0203,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "KLUG HECTOR RAMON Y KLUG SEBASTIAN ANDRES S CAP I SECC IV SOC SIMPLE (en",
+      "monto": 17890613,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.02,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "VIGER S.R.L.",
+      "monto": 17632577,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0197,
+      "n_cheques": 10
+    },
+    {
+      "nombre": "QSAND",
+      "monto": 17578264,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0197,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COOMARPES LTDA",
+      "monto": 17556323,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0196,
+      "n_cheques": 15
+    },
+    {
+      "nombre": "SURSEM SOCIEDAD ANONIMA",
+      "monto": 17294332,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0193,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GAGGION MARIA DEL CARMEN",
+      "monto": 17215297,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0192,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "BODEGAS ESMERALDAS SA",
+      "monto": 17200206,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0192,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GALLARDO NORMA BEATRIZ",
+      "monto": 16914549,
+      "tasa_prom": 29.2,
+      "pct_vp": 0.0189,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "SRB OBRAS Y SERVICIOS SRL",
+      "monto": 16786120,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0188,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "CONSTRUCCIONES S&C SAS",
+      "monto": 16737048,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0187,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "GIVA LOGISTIC SRL",
+      "monto": 16589437,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0185,
+      "n_cheques": 13
+    },
+    {
+      "nombre": "TIRABASSI ROMAN IVAN",
+      "monto": 16561812,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0185,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "RAMBO LUCAS ABEL",
+      "monto": 16234297,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0181,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "JUAN PERTICARINI Y CIA SRL",
+      "monto": 16154917,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0181,
+      "n_cheques": 8
+    },
+    {
+      "nombre": "COOPERATIVA DE TRABAJO ECOPILAR LIMITADA",
+      "monto": 16138093,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.018,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "QUILMES",
+      "monto": 15826365,
+      "tasa_prom": 14.79,
+      "pct_vp": 0.0177,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "CEC SA",
+      "monto": 15723776,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0176,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ABACO AGROINDUSTRIAL SA",
+      "monto": 15640378,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0175,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ENERGIAS PATAGONICAS SRL",
+      "monto": 15419488,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0172,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "AGRO SUPPLIES SRL S. R. L.",
+      "monto": 15349166,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0172,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "TUMINI OMAR RAUL",
+      "monto": 15255150,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0171,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TRIVENTO BODEGAS Y VI EDOS S.A.",
+      "monto": 15222173,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.017,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "SIBIU PRODUCCIONES S.A.S.",
+      "monto": 15167076,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.017,
+      "n_cheques": 24
+    },
+    {
+      "nombre": "TRON SRL",
+      "monto": 15090149,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0169,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "LUIS ARCEO S.R.L.",
+      "monto": 15039929,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0168,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "FORMATO GRAFICO S R L",
+      "monto": 14948370,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0167,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ARINCO SA",
+      "monto": 14895294,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0167,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "GO SERVICIOS DIGITALES SAS SAS",
+      "monto": 14890300,
+      "tasa_prom": 33.76,
+      "pct_vp": 0.0166,
+      "n_cheques": 57
+    },
+    {
+      "nombre": "AMAVET HORACIO EDUARDO",
+      "monto": 14823512,
+      "tasa_prom": 26.0,
+      "pct_vp": 0.0166,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "BASTIAAN SRL",
+      "monto": 14703908,
+      "tasa_prom": 35.0,
+      "pct_vp": 0.0164,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MUEBLERIA TORCA SA",
+      "monto": 14413019,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0161,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "WEBER HERMANOS SRL",
+      "monto": 14350402,
+      "tasa_prom": 35.0,
+      "pct_vp": 0.016,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "N.R. AGRO S.A",
+      "monto": 14276448,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.016,
+      "n_cheques": 13
+    },
+    {
+      "nombre": "MAREF S A",
+      "monto": 13894691,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0155,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ALMACEN DE SUEÑOS SAS",
+      "monto": 13860413,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0155,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ESTANCIA LA EMILIA SA",
+      "monto": 13774390,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0154,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "Patagonia S.G.R.",
+      "monto": 13623131,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0152,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CARNES DE HACIENDA SAS",
+      "monto": 13570576,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0152,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PRODUCTOS ROME SRL",
+      "monto": 13294073,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0149,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ALFREDO S. MONDINO HACIENDAS SRL",
+      "monto": 13043231,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0146,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MONDELEZ ARG SA",
+      "monto": 13001133,
+      "tasa_prom": 25.0,
+      "pct_vp": 0.0145,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CONSTRUCTORA SAN JOSE SRL",
+      "monto": 13000000,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0145,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TATETI SRL",
+      "monto": 12785278,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0143,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PISOS GERARDO MIZAWAK SA",
+      "monto": 12523060,
+      "tasa_prom": 32.59,
+      "pct_vp": 0.014,
+      "n_cheques": 10
+    },
+    {
+      "nombre": "ESTANCIAS DEL NORTE SA",
+      "monto": 12173708,
+      "tasa_prom": 32.49,
+      "pct_vp": 0.0136,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "KAWSAY SA",
+      "monto": 12126508,
+      "tasa_prom": 33.94,
+      "pct_vp": 0.0136,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "BELLUNO BIM SRL",
+      "monto": 12103553,
+      "tasa_prom": 29.5,
+      "pct_vp": 0.0135,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "GRAFICOS SRL SRL",
+      "monto": 12011184,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0134,
+      "n_cheques": 9
+    },
+    {
+      "nombre": "HERSAPEL SRL",
+      "monto": 12002835,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0134,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TRANSPORTE LA CARLOTA SAS",
+      "monto": 11966107,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0134,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ANDALUCIA SRL",
+      "monto": 11690081,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0131,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "VELVET COMFORT & DESIGN S.R.L.",
+      "monto": 11654998,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.013,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "PEREZ RIVERA E HIJOS SRL",
+      "monto": 11567345,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0129,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "EVALDO BOSSE E HIJOS SRL",
+      "monto": 11525397,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0129,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "PETROCELLI DIEGO DANIEL",
+      "monto": 11487362,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0128,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "TALLERES GRAFICOS PORTER S.R.L.",
+      "monto": 11401145,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0127,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "R51 MH AGRO Y CIA SA",
+      "monto": 11388974,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0127,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LUIS S FERRO SA",
+      "monto": 11269010,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0126,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COOPERATIVA AGRICOLA GANADERA LIMITADA",
+      "monto": 11264739,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0126,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "HA INVERSIONES SA",
+      "monto": 10949410,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0122,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "AGRO EMCODI SA",
+      "monto": 10902248,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0122,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LAS MARGARITAS SA",
+      "monto": 10853830,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0121,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "BAIRES QUIMICA SA",
+      "monto": 10682740,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0119,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "GRUPO PLEYART SA",
+      "monto": 10568423,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0118,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "Grupo Grafico del Norte SA",
+      "monto": 10551644,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0118,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "VMF SRL",
+      "monto": 10522680,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0118,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "FELIX E MATHET E HIJOS SA",
+      "monto": 10415379,
+      "tasa_prom": 32.38,
+      "pct_vp": 0.0116,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "EMEPA S A",
+      "monto": 10351482,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0116,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ELORTEGUI JULIO CESAR GUSTAVO EDUARDO Y MARIO MARCELO SH",
+      "monto": 10333348,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0116,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "C Y V EMBALAJES Y SERVICIOS SA",
+      "monto": 10167206,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0114,
+      "n_cheques": 7
+    },
+    {
+      "nombre": "CNF SA",
+      "monto": 10010012,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0112,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "AMERICA PAMPA AGROINDUSTRIAL S.A.",
+      "monto": 10004896,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0112,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PAVISUR SA",
+      "monto": 9964545,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0111,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "AZKENA SA",
+      "monto": 9940463,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0111,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "FLORES SERVIAN CONSTRUCCIONES SRL",
+      "monto": 9786537,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0109,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "NOVA FUSION SRL",
+      "monto": 9775040,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0109,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TRANSERVICE NEUQUEN SRL",
+      "monto": 9728146,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0109,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GRANARIA SA",
+      "monto": 9647893,
+      "tasa_prom": 35.0,
+      "pct_vp": 0.0108,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ARIDOS MOSCONI SRL",
+      "monto": 9569310,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0107,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "AGROMUNDIAL SA",
+      "monto": 9567498,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0107,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "EL TREBOL AJS SRL",
+      "monto": 9566944,
+      "tasa_prom": 32.38,
+      "pct_vp": 0.0107,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "AMIPAT SA",
+      "monto": 9560638,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0107,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "MONTI PABLO SIMON",
+      "monto": 9523314,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0106,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DON LUIS SRL",
+      "monto": 9514403,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0106,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "INMIX SA",
+      "monto": 9479628,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0106,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "JAUREGUI LORDA S R L",
+      "monto": 9342582,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0104,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "INTERCARNES AGROPECUARIA SA",
+      "monto": 9088475,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0102,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PINTURERIAS LAZARO SA",
+      "monto": 9076295,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0101,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PLEM AGRO SRL",
+      "monto": 8747025,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0098,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ALIMENTOS CASEROS SA",
+      "monto": 8693499,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0097,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "FRIOSAR SRL",
+      "monto": 8610457,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0096,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "NEWPANEL SA",
+      "monto": 8568465,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0096,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "MONASTERIO TATTESALL SA",
+      "monto": 8506685,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0095,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ASTURES SRL",
+      "monto": 8459354,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0095,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DISTRIBUIDORA SHARIF SRL",
+      "monto": 8436924,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0094,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DANTE TANINO HOGAR SA",
+      "monto": 8407622,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0094,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "EXAHOME SRL",
+      "monto": 8373695,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0094,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TT HOGAR S.A.",
+      "monto": 8354882,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0093,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PLUMAS VERDES SA",
+      "monto": 8346871,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0093,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "VENANZONI MIGUEL PACIFICO",
+      "monto": 8327493,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0093,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ROLCKA SRL",
+      "monto": 8143841,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0091,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LUJAN LOURDES ANALIA",
+      "monto": 8131046,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0091,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "BIO FAB SRL",
+      "monto": 8116468,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0091,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "SUAREZ FILABE SA",
+      "monto": 8109516,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0091,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "DUEL SRL",
+      "monto": 7970529,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0089,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "GRUPO MARTIZ SAS",
+      "monto": 7900006,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0088,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LA GUARIDA DEL ZORRO SA",
+      "monto": 7850774,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0088,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "FENIX DISTRIBUCIONES SOCIEDAD RESPONSABILIDAD LTDA SRL",
+      "monto": 7713884,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0086,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "REBORN SRL",
+      "monto": 7706113,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0086,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CASA DOGIL SA",
+      "monto": 7691176,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0086,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SOLUTION SERVICES SRL",
+      "monto": 7596348,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0085,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "DISTRIBUIDORA BELARDINELLI SAS",
+      "monto": 7555032,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0084,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LA CASSINA SA",
+      "monto": 7500545,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0084,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "BIOINGEPRO SRL SRL",
+      "monto": 7442275,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0083,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "CELESTINO Y ASOCIADOS SRL",
+      "monto": 7387933,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0083,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "IRIBERRI Y MOLINERO S A C I",
+      "monto": 7380932,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0083,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "PAPEL IMPORTANTE SA",
+      "monto": 7280178,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0081,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "BUNKERPRESS S.A.",
+      "monto": 7233524,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0081,
+      "n_cheques": 14
+    },
+    {
+      "nombre": "LORUSSO CONSTRUCTORA SA",
+      "monto": 7164811,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.008,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CAPDEVILA MADERAS SRL",
+      "monto": 7153181,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.008,
+      "n_cheques": 18
+    },
+    {
+      "nombre": "RIOS JORGE ENRIQUE",
+      "monto": 7144706,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.008,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PARDINI JOSE ABEL",
+      "monto": 7130763,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.008,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "IRAUPEN SRL",
+      "monto": 7102509,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0079,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "NARVAJA JORGE OSVALDO Y NARVAJA JOSE OSVALDO SH",
+      "monto": 7051903,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0079,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "PERANO HUGO Y MIGUEL ANGEL",
+      "monto": 6948733,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0078,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PLANARCO SRL",
+      "monto": 6846203,
+      "tasa_prom": 31.89,
+      "pct_vp": 0.0077,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "CORRAL DE PIEDRA SA",
+      "monto": 6840438,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0076,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "SERVMAZ J & Y INGCON SRL",
+      "monto": 6828945,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0076,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "WORK PROJECT GROUP SA",
+      "monto": 6723060,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0075,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LAYLOR SAS",
+      "monto": 6644683,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0074,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ESTANCIAS LOS BAGUALES SA",
+      "monto": 6625593,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0074,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "GURRUCHAGA DURAND JUAN A Y JUAN M SS SOCIEDADES CAP I SECCION IV",
+      "monto": 6512874,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0073,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DELFINO OLINDO GERARDO",
+      "monto": 6478023,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0072,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COMPAÑIA PARINI SRL",
+      "monto": 6354433,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0071,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CASA HUTTON SAU",
+      "monto": 6279459,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.007,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GRAFICA IGMA S.R.L",
+      "monto": 6274154,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.007,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "FRAIX JORGE ESTEBAN",
+      "monto": 6245241,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.007,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ASOCIACION COOPERATIVA TRANSPORTADORA DE GAS DEL SUR DE CORDOBA LTDA",
+      "monto": 6215161,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0069,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ZAJD ARY DEMIAN",
+      "monto": 6119413,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0068,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ARAUCOTTON INDUSTRIA PAPELERA SRL",
+      "monto": 6117532,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0068,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "MS INSUMOS SRL",
+      "monto": 6085386,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0068,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ILSA SA",
+      "monto": 5957310,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0067,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "GRAFICA EMEDE SRL",
+      "monto": 5936353,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0066,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "AGRICOR SA",
+      "monto": 5926552,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0066,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DIEMINGER DAVINA DEL CARMEN ELIZABETH",
+      "monto": 5893287,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0066,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AGRO CHACO SRL",
+      "monto": 5893000,
+      "tasa_prom": 32.84,
+      "pct_vp": 0.0066,
+      "n_cheques": 9
+    },
+    {
+      "nombre": "ESDH SA",
+      "monto": 5871133,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0066,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ESTANCIAS GRACIARENA SA SA",
+      "monto": 5865282,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0066,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "KASEM FERNANDO DAVID",
+      "monto": 5775352,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0065,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SNAP ARGENTINA S.R.L.",
+      "monto": 5772710,
+      "tasa_prom": 32.64,
+      "pct_vp": 0.0065,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "VELOTERI PERFORACIONES SA",
+      "monto": 5766722,
+      "tasa_prom": 32.93,
+      "pct_vp": 0.0064,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "BAGS STORE SRL",
+      "monto": 5765544,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0064,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "COMERCIALIZADORA G Y C SRL",
+      "monto": 5765474,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0064,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PATAS BLANCAS SA",
+      "monto": 5699032,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0064,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SIETE SAUCES SA",
+      "monto": 5646471,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0063,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "FORTEZZA SA",
+      "monto": 5636441,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0063,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "LA ERNESTINA SA",
+      "monto": 5632305,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0063,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ENCENAR SA",
+      "monto": 5531452,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0062,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "ESTANCIA LA PELADA GANADERA Y COMERCIAL SA",
+      "monto": 5521961,
+      "tasa_prom": 32.19,
+      "pct_vp": 0.0062,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "FEBOLO JOSE ERNESTO",
+      "monto": 5499676,
+      "tasa_prom": 33.9,
+      "pct_vp": 0.0061,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "SZULDINER JAVIER HECTOR",
+      "monto": 5485189,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0061,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MADETEC SA",
+      "monto": 5456194,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0061,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "MSVMUEBLERIA SAS",
+      "monto": 5444208,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0061,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PETA SRL SRL",
+      "monto": 5427888,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0061,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "SASSMUSS SRL",
+      "monto": 5404593,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.006,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "KITTLEIN LUIS MARIA",
+      "monto": 5392012,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.006,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "AGROBOS SA",
+      "monto": 5336955,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.006,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AGROPECUARIA EL 26 SA",
+      "monto": 5317862,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0059,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "HIDROPER SRL",
+      "monto": 5309744,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0059,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "EL MARRULLERO SA",
+      "monto": 5296731,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0059,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "PROPIEDADES DE LA PATAGONIA SUR SA",
+      "monto": 5241939,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0059,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "BILOMAT",
+      "monto": 5168320,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0058,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "DISTRIBUIDORA OGGIER SRL",
+      "monto": 5166496,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0058,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "KRALICEK OBRAS CIVILES S.A.",
+      "monto": 5128734,
+      "tasa_prom": 29.21,
+      "pct_vp": 0.0057,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "MENDOS DISTRIBUCIONES SA",
+      "monto": 5083314,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0057,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AGROSER SRL",
+      "monto": 5063091,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0057,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "PREMECOL SRL",
+      "monto": 5000000,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0056,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "RAMSES SRL",
+      "monto": 5000000,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0056,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CASSARA MAXIMILIANO EZEQUIEL",
+      "monto": 4970451,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0056,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CARDONATTO JUAN CARLOS Y MIRTHA ROSA S CAP I SECC IV",
+      "monto": 4938806,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0055,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "KEMET SRL",
+      "monto": 4935883,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0055,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "PETROLIDER SRL",
+      "monto": 4935100,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0055,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "OMAR ALBERTO VOLPI E HIJOS DE VOLPI OMAR SOC SIMPLE",
+      "monto": 4906838,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0055,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AGRODIFE SRL",
+      "monto": 4842280,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0054,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "OBRAPLUS SA",
+      "monto": 4830957,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0054,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "COMERCIAL TERRA SA",
+      "monto": 4820288,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0054,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ROMAGNOLI GABRIEL LEANDRO",
+      "monto": 4753713,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0053,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CHAPARRO PEDRO LUIS",
+      "monto": 4693931,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0052,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PINTURERIAS URBANAS SRL",
+      "monto": 4678671,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0052,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "CALUVA JORGE DENIS",
+      "monto": 4628301,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0052,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "R&F EXTINCION SA",
+      "monto": 4520652,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0051,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "NAVARRO FORNE GUSTAVO PABLO ANTONI",
+      "monto": 4477345,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MATER HOME SA",
+      "monto": 4431724,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.005,
+      "n_cheques": 11
+    },
+    {
+      "nombre": "DON HENRY SAS",
+      "monto": 4303275,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0048,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "CLEMAT AGRO S CAP I SECC IV",
+      "monto": 4280820,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0048,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MURIEL MUEBLES SRL",
+      "monto": 4257320,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0048,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MADERERA EL CONDOR SRL",
+      "monto": 4176556,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0047,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ESTABLECIMIENTO EL ALBARDON SA SA",
+      "monto": 4101759,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0046,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "MARIANO ALBERTO Y JOSE MARIA FAVOLE SH",
+      "monto": 4097382,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0046,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "POGGIO HNOS SAS",
+      "monto": 4022384,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0045,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DABEFA SA",
+      "monto": 3993436,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0045,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GUGA DISTRIBUCIONES SAS",
+      "monto": 3983306,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0045,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "Anmax Construcciones S.R.L.",
+      "monto": 3977836,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0044,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "INSTITUTO PANAMERICANO DE SALUD SA",
+      "monto": 3905765,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0044,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MERCADO SANITARIO MDQ SA",
+      "monto": 3854684,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0043,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "EDITORIAL GUADAL S.A.",
+      "monto": 3834694,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0043,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "ECHEGARAY ANABELLA JAQUELINE",
+      "monto": 3828227,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0043,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ELECTRICIDAD TOTAL SA",
+      "monto": 3785911,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0042,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GABARAIN MATERIALES SA",
+      "monto": 3771696,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0042,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DEPAOLI & TROSCE CONSTRUCTORA S R L",
+      "monto": 3745184,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0042,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "DAMALEN AGROPECUARIA DE FRANCISCO MADERO SA",
+      "monto": 3717857,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0042,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SERRANIAS DE LOLEN SA SA",
+      "monto": 3661430,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0041,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ALUSTIZA JOSE MARIA BAUTISTA",
+      "monto": 3647878,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0041,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PUZITANELLI ROXANA ISABEL",
+      "monto": 3616143,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.004,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PREAR PRETENSADOS ARGENTINOS S A",
+      "monto": 3602269,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.004,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TRES BORDES SA",
+      "monto": 3601459,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.004,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "LACROUTS MARCELO JUAN",
+      "monto": 3577190,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.004,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COOPERATIVA AGRICOLA GANADERA LTDA DE ADOLFO ALSINA",
+      "monto": 3538299,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.004,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PERTICARINI JUAN EDUARDO",
+      "monto": 3517022,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0039,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "NORWAN GROUP SRL",
+      "monto": 3516384,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0039,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "DOÑA ONILDA SA",
+      "monto": 3507126,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0039,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "FIORINO JORGE LEONARDO",
+      "monto": 3490039,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0039,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ELVIRA DURDOS HERMANOS SRL",
+      "monto": 3441148,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0038,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "ARRUFAT JAVIER RICARDO",
+      "monto": 3434809,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0038,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "EL PELUDO SA",
+      "monto": 3409121,
+      "tasa_prom": 33.57,
+      "pct_vp": 0.0038,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "PEDRO GENTA Y CIA SA",
+      "monto": 3399507,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0038,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "IVITY SA",
+      "monto": 3397218,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0038,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GORTARI AGROPECUARIA SAAGMS",
+      "monto": 3364988,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0038,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DEL SUR CONSTRUCCIONES Y SERVICIOS SRL",
+      "monto": 3325401,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0037,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "HUINCUL LICAN SA",
+      "monto": 3320250,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0037,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "RTM LOGISTICA SRL",
+      "monto": 3317732,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0037,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LABORATORIO SAN PABLO PRODUCTOS BIOLOGICOS S.R.L.",
+      "monto": 3261709,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0036,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MIQUELARENA CARLOS OSVALDO",
+      "monto": 3252597,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0036,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "BUILDING PATAGONIA SRL",
+      "monto": 3216986,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0036,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CAROSELLA Y BARBA SA",
+      "monto": 3214852,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0036,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PINO NESTOR EDUARDO",
+      "monto": 3210398,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0036,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "SAFARI AUTOMOTORES SA",
+      "monto": 3186328,
+      "tasa_prom": 33.72,
+      "pct_vp": 0.0036,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "OLYGA SA",
+      "monto": 3183225,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0036,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PASTOREO SRL",
+      "monto": 3179566,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0036,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SAN ESTEBAN SRL",
+      "monto": 3160017,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0035,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "EXPLOTACION PESQUERA DE LA PATAGONIA SA",
+      "monto": 3157414,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0035,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "DOÑA JULIA SA",
+      "monto": 3151663,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0035,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PORCEL CLAUDIA MABEL",
+      "monto": 3128505,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0035,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "DE GAETANI LEANDRO",
+      "monto": 3070567,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0034,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DENITA MADERAS S R L",
+      "monto": 3027979,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0034,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "DINAMIC INDUSTRIAL SRL",
+      "monto": 2967550,
+      "tasa_prom": 33.94,
+      "pct_vp": 0.0033,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "ESTACION FERREYRA SRL SRL",
+      "monto": 2962733,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0033,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "GUTIERREZ CARLOS MARIA",
+      "monto": 2960700,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0033,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CONGRESO 2580 SRL",
+      "monto": 2934713,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0033,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PELLEGRINI IVAN FLAVIO",
+      "monto": 2920146,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0033,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SANTA FELICITAS SRL",
+      "monto": 2912405,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0033,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GARCIA CARLOS ALBERTO",
+      "monto": 2888957,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0032,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "FEIBA SOCIEDAD ANONIMA",
+      "monto": 2871415,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0032,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "FORLEN SA",
+      "monto": 2864670,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0032,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "SIRIAGRO SAS",
+      "monto": 2854991,
+      "tasa_prom": 34.01,
+      "pct_vp": 0.0032,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "INDELPLAST SRL",
+      "monto": 2825405,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0032,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "REYUNOS SA",
+      "monto": 2802834,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0031,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "FRASER MARIA YAEL",
+      "monto": 2745185,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0031,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "FASSI MIGUEL ANGEL",
+      "monto": 2737000,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0031,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ELEVATE SRL",
+      "monto": 2726526,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.003,
+      "n_cheques": 6
+    },
+    {
+      "nombre": "DELIANA SA",
+      "monto": 2699504,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.003,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "DOMINGUEZ DANIELA NOEMI",
+      "monto": 2677954,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.003,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "CAMPO CUATRO SA",
+      "monto": 2614136,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0029,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ASOCIACION REGIONAL DE COOPERATIVAS DE SERVICIOS PUBLICOS LTDA",
+      "monto": 2609806,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0029,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COURREGES FRANCISCO PEDRO",
+      "monto": 2525344,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0028,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "Mm Teamwork S. R. L.",
+      "monto": 2522136,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0028,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TECNO FUNDACIONES SRL",
+      "monto": 2477566,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0028,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CLUB ATLETICO ROSARIO CENTRAL",
+      "monto": 2451239,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0027,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "HESAR HNOS SA",
+      "monto": 2393724,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0027,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COSSAVELLA DANIEL Y COSSAVELLA EDUARDO SH",
+      "monto": 2379662,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0027,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TESTA HERMANOS S CAP I SECC IV",
+      "monto": 2376921,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0027,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CRACCO HECTOR EDUARDO",
+      "monto": 2362955,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0026,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "Lastcall SA",
+      "monto": 2334977,
+      "tasa_prom": 35.0,
+      "pct_vp": 0.0026,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "EL RINDE SAS",
+      "monto": 2330278,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0026,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "GODOY HECTOR OMAR",
+      "monto": 2305853,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0026,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CAVALLERO HENRY SANTIAGO",
+      "monto": 2287347,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0026,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CONRERO SILVIO TADEO",
+      "monto": 2248523,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0025,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ROMA SERGIO FRANCISCO",
+      "monto": 2216465,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0025,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "AGROPECUARIA EL PATRIARCA SA",
+      "monto": 2207470,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0025,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TRADICION GANADERA SA",
+      "monto": 2193294,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0025,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AGROPECUARIA SAN NICOLAS SRL",
+      "monto": 2192414,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0025,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "LA ADELAIDA SA",
+      "monto": 2187421,
+      "tasa_prom": 33.57,
+      "pct_vp": 0.0024,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "SAITT SRL",
+      "monto": 2175590,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0024,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "MADERAS TABAY SRL",
+      "monto": 2172390,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0024,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MIGUEL Y ALFREDO MARGARIA SRL",
+      "monto": 2142796,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0024,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "EL TRIANGULO SA",
+      "monto": 2086594,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0023,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ESTACION EL BAJO SA",
+      "monto": 2081125,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0023,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "REZUC DANIEL ALEJANDRO",
+      "monto": 2075165,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0023,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "PORPAL3 SAS",
+      "monto": 2055949,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0023,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PANIZ AGUSTIN",
+      "monto": 2032136,
+      "tasa_prom": 34.35,
+      "pct_vp": 0.0023,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "HERGENRETHER WALTER DANIEL",
+      "monto": 1992660,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0022,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "LUBRE SRL",
+      "monto": 1975839,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0022,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "ELINA SUSANA SRL",
+      "monto": 1957479,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0022,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "JJ CONSTRUCCIONES SAS",
+      "monto": 1936917,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0022,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DOTTI LUIS MARIA",
+      "monto": 1911996,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0021,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LARRAURI JOSE ANTONIO",
+      "monto": 1891973,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0021,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "BONARDO JUAN PABLO BONARDO MARIA FLORENCIA Y NUOZZI ARIEL OSVALDO SOC SIMPLE",
+      "monto": 1868866,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0021,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "TORRICO JOSE ANTONIO",
+      "monto": 1861414,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0021,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PROYECTOS DEL NORTE SRL",
+      "monto": 1860395,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0021,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "LACTEOS LA SAGRADA SA",
+      "monto": 1854608,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0021,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TECNOMADERA SRL",
+      "monto": 1852533,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0021,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TIBALDO JEREMIAS NAHUEL",
+      "monto": 1834942,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0021,
+      "n_cheques": 5
+    },
+    {
+      "nombre": "MONDINO DANIEL Y GRIMALDI DIEGO SOCIEDADES CAP I SECCION IV",
+      "monto": 1819463,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.002,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "BARTOMIOLI GIANFRANCO",
+      "monto": 1803510,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.002,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "NEXTRANS SRL",
+      "monto": 1761052,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.002,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ANTONIAZZI HNOS S A",
+      "monto": 1740340,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0019,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COOPERATIVA AGROPECUARIA DE BIGAND LTDA",
+      "monto": 1729358,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0019,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "TROMBETTA AVIACION AGRICOLA SRL",
+      "monto": 1705994,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0019,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "QUINTEROS GONZALO EMMANUEL",
+      "monto": 1702463,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0019,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LA CARIDAD SRL",
+      "monto": 1679690,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0019,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "SALVADOR CONSTRUCCIONES SA",
+      "monto": 1663757,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0019,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TRIM ARQUITECTURA SRL",
+      "monto": 1639146,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0018,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SECAR SRL",
+      "monto": 1588802,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0018,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TRAN SER SA",
+      "monto": 1542294,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0017,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "JONES Y HANDLEY SRL",
+      "monto": 1502683,
+      "tasa_prom": 34.0,
+      "pct_vp": 0.0017,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "LOPEZ ADRIAN OSCAR",
+      "monto": 1489614,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0017,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MAIOCCO CEREALES SA",
+      "monto": 1475406,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0016,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "CAMPANELA CARLOS PEDRO",
+      "monto": 1455115,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0016,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DISTRIMEC SRL",
+      "monto": 1442704,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0016,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AGROSERVICIOS SPESOT SA",
+      "monto": 1441870,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0016,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MORETE RUBEN ROBERTO",
+      "monto": 1427147,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0016,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "Marqueza S. R. L.",
+      "monto": 1396470,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0016,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CERAMICA CENTRO SA",
+      "monto": 1392112,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0016,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MAYOR SA",
+      "monto": 1380000,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0015,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "FIDEICOMISO RESERVA TAJAMAR",
+      "monto": 1369442,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0015,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COMERCIALIZADORA MARA SA",
+      "monto": 1359541,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0015,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "BELTRAMINO RAUL TITO",
+      "monto": 1351600,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0015,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "COOPERATIVA AGRICOLA GANADERA DE PEYRANO",
+      "monto": 1337760,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0015,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "K VA CONSTRUCCIONES SA",
+      "monto": 1329010,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0015,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ESTABLECIMIENTO TATAY SA",
+      "monto": 1320932,
+      "tasa_prom": 33.97,
+      "pct_vp": 0.0015,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "CID MADERAS SRL",
+      "monto": 1267945,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0014,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "COOPERATIVA DE PROVISION DE AGUA POTABLE VIVIENDA Y SERVICIO ASISTENCIALES DE",
+      "monto": 1266194,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0014,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "ASC LIBROS JURIDICOS SA",
+      "monto": 1254711,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0014,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CASSAN FRANCO ESTEBAN MARINO JUAN MANUEL",
+      "monto": 1235818,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0014,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GALLECIO EZEQUIEL",
+      "monto": 1233377,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0014,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ABEL BERAZATEGUI SA",
+      "monto": 1231435,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0014,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PAMPA MIA SAS",
+      "monto": 1229106,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0014,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "JPL AGRO SA",
+      "monto": 1224109,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0014,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LOS 7 OMBUES SA",
+      "monto": 1217388,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0014,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COMA GRUPO IMPRESOR SRL",
+      "monto": 1197883,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0013,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "BARRIONUEVO ESTEBAN MANUEL",
+      "monto": 1194887,
+      "tasa_prom": 34.12,
+      "pct_vp": 0.0013,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "LARDIES HORACIO ESTEBAN",
+      "monto": 1182896,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0013,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TECNOLOGIA INDUSTRIAL DE MAQUINAS Y HERRAMIENTAS SRL",
+      "monto": 1176762,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0013,
+      "n_cheques": 4
+    },
+    {
+      "nombre": "PEREYRO SILVIO DANIEL",
+      "monto": 1152679,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0013,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GRAU Y WEISS SA",
+      "monto": 1151428,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0013,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COMPAÑIA DESARROLLADORA DE INMUEBLES SA",
+      "monto": 1136833,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0013,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COOPERATIVA VITIVINICOLA DE MENDOZA LTDA",
+      "monto": 1135139,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0013,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SOBRERO ROBERTO PEDRO CARMEN",
+      "monto": 1124707,
+      "tasa_prom": 34.35,
+      "pct_vp": 0.0013,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "BICHO NORTEÑO SAS",
+      "monto": 1113377,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0012,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DELYAR SA",
+      "monto": 1108248,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0012,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "FONTANA BONO HECTOR HORACIO",
+      "monto": 1105325,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0012,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "LOS BOCHAS SRL",
+      "monto": 1103673,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0012,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "2GARETTO SRL",
+      "monto": 1092343,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0012,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "I2 PRODUCTORA SRL",
+      "monto": 1067946,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0012,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DE DOMINGO FRANCISCO JORGE ESTEBAN",
+      "monto": 1059970,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0012,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "BAULETTO SRL",
+      "monto": 1026788,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0011,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "METALURGICA DON DEMETRIO SA",
+      "monto": 1021413,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0011,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CONAR SA",
+      "monto": 990836,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0011,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CR88 SA",
+      "monto": 934508,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.001,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "DON DELFINO SA",
+      "monto": 913334,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.001,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ESTABLECIMIENTO LOS NIETOS S CAP I SECC IV",
+      "monto": 895749,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.001,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "PINTURAS LUJAN DISTRIBUCIONES SRL",
+      "monto": 874431,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.001,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LA REDENCION SA",
+      "monto": 867075,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.001,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MUNDO PET SRL",
+      "monto": 862310,
+      "tasa_prom": 37.0,
+      "pct_vp": 0.001,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "DEL SOL CONSTRUCTORA SADSCONSA PARQUE REGIONAL SUR UT",
+      "monto": 855233,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.001,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "BORTOLUZZI CARLOS HILARIO",
+      "monto": 851519,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.001,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GRANDI RICARDO OSCAR",
+      "monto": 848086,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0009,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CINCUENTA Y NUEVE SRL",
+      "monto": 826950,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0009,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MUEBLERIA SAN MARTIN SRL",
+      "monto": 818719,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0009,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "EXPRESO RUTA 12 DE SALOMON CANIEVSKY SOCIEDAD ANONIMA",
+      "monto": 793483,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0009,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ROMAGNOLO CARLOS RAUL",
+      "monto": 773624,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0009,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ROJAS VANINA GRISEL",
+      "monto": 748769,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0008,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "OSCAR Y SERGIO BIROCCIO SA",
+      "monto": 727183,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0008,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "TRESPANDO NESTOR GABRIEL",
+      "monto": 698373,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0008,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TALLERES GRAFICOS POL DE PRADELLA EDUARDO LUIS Y CENDON NOEMI SH",
+      "monto": 691250,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0008,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AGROTECNOLOGIA Y SERVICIOS SA",
+      "monto": 687086,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0008,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CLUB ATLETICO BIBLIOTECA Y MUTUAL ARGENTINO",
+      "monto": 686708,
+      "tasa_prom": 34.35,
+      "pct_vp": 0.0008,
+      "n_cheques": 3
+    },
+    {
+      "nombre": "LEMES RAMON ALEJANDRO",
+      "monto": 664491,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0007,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "AVICOLA LUJAN DE CUYO SA",
+      "monto": 663927,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0007,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PR12COLOR SRL",
+      "monto": 649450,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0007,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CONYLOG SRL",
+      "monto": 639000,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0007,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SOSA ADRIAN OSCAR",
+      "monto": 637113,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0007,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PAGANI GUILLERMO CARLOS",
+      "monto": 608546,
+      "tasa_prom": 31.0,
+      "pct_vp": 0.0007,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "ZELARAYAN RICARDO JOSE",
+      "monto": 606489,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0007,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "COOPERATIVA VITIVINICOLA AGRO INDUSTRIA NORTE MENDOCINO LTDA",
+      "monto": 603552,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0007,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "GIRETTI ARIEL ADELMO Y GIRETTI JORGE PABLO",
+      "monto": 588630,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0007,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GRUPO FUENTE DE LAS SIERRAS SA",
+      "monto": 581991,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0007,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LA ASTURIANA S.R.L.",
+      "monto": 568192,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0006,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "COPPSA GROUP SA",
+      "monto": 559972,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0006,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "OFFIDESK SRL",
+      "monto": 547386,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0006,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MOSS JUAN CARLOS",
+      "monto": 542839,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0006,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "COMERCIAL DEL RIO",
+      "monto": 535839,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0006,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "FABBRO OSVALDO LUIS",
+      "monto": 527068,
+      "tasa_prom": 36.0,
+      "pct_vp": 0.0006,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ESEVERRI BARBARA ALEJANDRA",
+      "monto": 526947,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0006,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CONSTRUCCIONES & MADERAS SRL",
+      "monto": 525551,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0006,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GRAFICA OFFSET SRL",
+      "monto": 518927,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0006,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TRAVERSO LUIS OSVALDO",
+      "monto": 503548,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0006,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "4 N AGRONEGOCIOS SRL",
+      "monto": 490684,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "CENTRALDENARO SAS",
+      "monto": 490000,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SAN JOSE MAURO ALEJANDRO",
+      "monto": 480276,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "RIOS GUSTAVO FABIAN",
+      "monto": 470757,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SALSA SA",
+      "monto": 448237,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "POCHETTINO CRISTIAN MARIANO",
+      "monto": 435904,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TABORRO OMAR E Y TABORRO RAMIRO SH",
+      "monto": 432614,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "RANGEL SRL",
+      "monto": 432600,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "FIDELIBUS ANDRES",
+      "monto": 427354,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "JVG GASTROPAN SRL",
+      "monto": 424304,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0005,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PRODUCTORES DE YERBA MATE DE SANTO PIPO SCL",
+      "monto": 359734,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0004,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TISOCCO PABLO DANIEL",
+      "monto": 297722,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0003,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "GRUPO SILAMAC SA",
+      "monto": 291635,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0003,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LA RESMA DEL NORTE SA",
+      "monto": 284878,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0003,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SANDOZ CARLOS ALBERTO",
+      "monto": 278873,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0003,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "ASOCIACION MUTUAL PERSONAL SANCOR",
+      "monto": 255382,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0003,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "SOSA KEVIN FABIAN",
+      "monto": 238753,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0003,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LOS ARMINIOS SAS",
+      "monto": 235350,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0003,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "TECSAN INGENIERIA AMBIENTAL",
+      "monto": 230143,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0003,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "MAIDANA ANDREA FLAVIA",
+      "monto": 222016,
+      "tasa_prom": 29.0,
+      "pct_vp": 0.0002,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LOS MOROS SRL",
+      "monto": 210099,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0002,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "HERLEIN HUGO CESAR Y MEDEOT ROSA MABEL SOC SIMPLE",
+      "monto": 199518,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0002,
+      "n_cheques": 2
+    },
+    {
+      "nombre": "MASTELLONE HNOS SA",
+      "monto": 195981,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0002,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "VAZQUEZ RUBEN EDGARDO",
+      "monto": 177177,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0002,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LIBRA HERNAN JESUS",
+      "monto": 164731,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0002,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "PAPASIDERO AGUSTIN ALFREDO",
+      "monto": 151949,
+      "tasa_prom": 32.0,
+      "pct_vp": 0.0002,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "BARRUTIA VANESA ELISABET",
+      "monto": 134118,
+      "tasa_prom": 30.0,
+      "pct_vp": 0.0001,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "VILCA CRISTIAN",
+      "monto": 130242,
+      "tasa_prom": 35.0,
+      "pct_vp": 0.0001,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "RUIZ DIAZ CHRISTIAN LEANDRO",
+      "monto": 126246,
+      "tasa_prom": 20.0,
+      "pct_vp": 0.0001,
+      "n_cheques": 1
+    },
+    {
+      "nombre": "LIZZI HNOS AGROPECUARIA SRL",
+      "monto": 77890,
+      "tasa_prom": 33.0,
+      "pct_vp": 0.0001,
+      "n_cheques": 1
+    }
+  ],
+  "cpd_vencimientos": [
+    {
+      "fecha": "03/12",
+      "dia": "Jue",
+      "monto": 456329115
+    },
+    {
+      "fecha": "04/12",
+      "dia": "Vie",
+      "monto": 414872282
+    },
+    {
+      "fecha": "09/12",
+      "dia": "Mié",
+      "monto": 417381017
+    },
+    {
+      "fecha": "10/12",
+      "dia": "Jue",
+      "monto": 658475844
+    },
+    {
+      "fecha": "11/12",
+      "dia": "Vie",
+      "monto": 1441919059
+    },
+    {
+      "fecha": "14/12",
+      "dia": "Lun",
+      "monto": 1878633239
+    },
+    {
+      "fecha": "15/12",
+      "dia": "Mar",
+      "monto": 615501887
+    },
+    {
+      "fecha": "16/12",
+      "dia": "Mié",
+      "monto": 2744366945
+    },
+    {
+      "fecha": "17/12",
+      "dia": "Jue",
+      "monto": 1235970611
+    },
+    {
+      "fecha": "18/12",
+      "dia": "Vie",
+      "monto": 1012509632
+    },
+    {
+      "fecha": "21/12",
+      "dia": "Lun",
+      "monto": 1397136714
+    },
+    {
+      "fecha": "22/12",
+      "dia": "Mar",
+      "monto": 830018614
+    },
+    {
+      "fecha": "23/12",
+      "dia": "Mié",
+      "monto": 3032279377
+    },
+    {
+      "fecha": "28/12",
+      "dia": "Lun",
+      "monto": 1659724214
+    },
+    {
+      "fecha": "29/12",
+      "dia": "Mar",
+      "monto": 336316628
+    }
+  ],
+  "atribucion": {
+    "delta_total": 4.001,
+    "pn_prev": 90846759517,
+    "items": [
+      {
+        "n": "Resultado Títulos Públicos en $",
+        "t": "Precio",
+        "bps": -0.6193,
+        "dp": -5.6258,
+        "det": "Código 4000000000000000001"
+      },
+      {
+        "n": "Diferencia de Cotizacion US3",
+        "t": "Precio",
+        "bps": -0.9827,
+        "dp": -8.9273,
+        "det": "Código 4000000000000000009"
+      },
+      {
+        "n": "Resultado Cheque Pago diferido US3",
+        "t": "Devengo",
+        "bps": 0.2128,
+        "dp": 1.9332,
+        "det": "Código 4000000000000000010"
+      },
+      {
+        "n": "Resultado de Operacion Futuro",
+        "t": "MTM",
+        "bps": -0.579,
+        "dp": -5.26,
+        "det": "Código 4000000000000000013"
+      },
+      {
+        "n": "Gastos por negociación de Cheque de Pago Diferido",
+        "t": "Costo",
+        "bps": -0.0367,
+        "dp": -0.3333,
+        "det": "Código 4001001000000000013"
+      },
+      {
+        "n": "Gastos por Negociacion de Cheque de Pago Diferido DMAE",
+        "t": "Costo",
+        "bps": -0.0,
+        "dp": -0.0,
+        "det": "Código 4001001000000000021"
+      },
+      {
+        "n": "Resultado por CPD incobrables",
+        "t": "Costo",
+        "bps": -0.0,
+        "dp": -0.0,
+        "det": "Código 4001002000000000021"
+      },
+      {
+        "n": "Honorarios de Administración",
+        "t": "Costo",
+        "bps": -0.7317,
+        "dp": -6.6471,
+        "det": "Código 4001002001000000000"
+      },
+      {
+        "n": "Gastos Sociedad Depositaria",
+        "t": "Costo",
+        "bps": -0.0,
+        "dp": -0.0,
+        "det": "Código 4001002002000000002"
+      },
+      {
+        "n": "Resultado Cheques de Pago Diferido",
+        "t": "Devengo",
+        "bps": 6.2969,
+        "dp": 57.2054,
+        "det": "Código 4002001000000000017"
+      },
+      {
+        "n": "Rentas en $",
+        "t": "Devengo",
+        "bps": -0.0,
+        "dp": -0.0,
+        "det": "Código 4002001000000000018"
+      },
+      {
+        "n": "Resultado por venta Cheques",
+        "t": "Devengo",
+        "bps": -0.0,
+        "dp": -0.0,
+        "det": "Código 4002001000000000021"
+      },
+      {
+        "n": "Intereses Pase",
+        "t": "Devengo",
+        "bps": 0.0339,
+        "dp": 0.3083,
+        "det": "Código 4002001000000000022"
+      },
+      {
+        "n": "Intereses Caución",
+        "t": "Devengo",
+        "bps": -0.0,
+        "dp": -0.0,
+        "det": "Código 4002001002000000002"
+      },
+      {
+        "n": "Resultado por Tenencia Títulos Provinciales",
+        "t": "Precio",
+        "bps": 0.1015,
+        "dp": 0.9222,
+        "det": "Código 4002001004000000013"
+      },
+      {
+        "n": "Gastos Soc. Depositaria",
+        "t": "Costo",
+        "bps": -0.0685,
+        "dp": -0.6225,
+        "det": "Neto de 4 cuenta(s)"
+      },
+      {
+        "n": "Money Market (FCI)",
+        "t": "Devengo",
+        "bps": 0.444,
+        "dp": 4.0336,
+        "det": "Neto de 2 cuenta(s)"
+      },
+      {
+        "n": "Residual / ajustes contables",
+        "t": "Otros",
+        "bps": -0.0703,
+        "dp": null,
+        "det": "Diferencia entre RESULTADOS total y cuentas desagregadas"
+      }
+    ]
+  },
+  "cuits": [
+    "20121244757",
+    "20145297991",
+    "20201078548",
+    "20204561568",
+    "20219408863",
+    "20255395387",
+    "20284992726",
+    "20387691511",
+    "20428482787",
+    "23207378534",
+    "27297084106",
+    "30500266305",
+    "30500548041",
+    "30500839275",
+    "30500873635",
+    "30501190620",
+    "30503423347",
+    "30506730038",
+    "30525517094",
+    "30533789672",
+    "30533976766",
+    "30546208520",
+    "30546500086",
+    "30547242331",
+    "30548083156",
+    "30558766987",
+    "30560298796",
+    "30564784806",
+    "30574984501",
+    "30581459285",
+    "30582922809",
+    "30584922229",
+    "30591435562",
+    "30597971598",
+    "30598929080",
+    "30604075269",
+    "30605796016",
+    "30609043004",
+    "30611689507",
+    "30624998193",
+    "30629808163",
+    "30632581072",
+    "30633765827",
+    "30638379062",
+    "30646167775",
+    "30647261570",
+    "30647727545",
+    "30650281604",
+    "30655116512",
+    "30659040154",
+    "30664025015",
+    "30673882028",
+    "30673904900",
+    "30682713700",
+    "30685179462",
+    "30685376349",
+    "30687310434",
+    "30690076043",
+    "30694668107",
+    "30697885508",
+    "30702992857",
+    "30707176713",
+    "30707291768",
+    "30707355537",
+    "30707373772",
+    "30707912673",
+    "30707927948",
+    "30708009179",
+    "30708027398",
+    "30708028262",
+    "30708045167",
+    "30708127880",
+    "30708133139",
+    "30708232692",
+    "30708247282",
+    "30708271868",
+    "30708333103",
+    "30708434295",
+    "30708542195",
+    "30708619872",
+    "30708699744",
+    "30708701072",
+    "30709348589",
+    "30709454974",
+    "30709783803",
+    "30709823686",
+    "30710025890",
+    "30710220685",
+    "30710254830",
+    "30710287410",
+    "30710290462",
+    "30710301790",
+    "30710380178",
+    "30710501285",
+    "30710565127",
+    "30710757131",
+    "30710911580",
+    "30710998457",
+    "30711055467",
+    "30711096473",
+    "30711191875",
+    "30711566771",
+    "30711626170",
+    "30711723028",
+    "30711727090",
+    "30711802807",
+    "30711877505",
+    "30711903662",
+    "30712086463",
+    "30712299327",
+    "30713322705",
+    "30714096164",
+    "30714187526",
+    "30714291420",
+    "30714313963",
+    "30714620211",
+    "30714702854",
+    "30714711314",
+    "30714741388",
+    "30714921904",
+    "30714969885",
+    "30714972630",
+    "30715327720",
+    "30715373080",
+    "30715375954",
+    "30715720007",
+    "30715722964",
+    "30715836366",
+    "30715867873",
+    "30715885448",
+    "30715895028",
+    "30715920898",
+    "30715965832",
+    "30715973827",
+    "30716256126",
+    "30716278790",
+    "30716613522",
+    "30716651122",
+    "30716651521",
+    "30716745615",
+    "30716770237",
+    "30717141853",
+    "30717205525",
+    "30717284751",
+    "30717284840",
+    "30717305449",
+    "30717395154",
+    "30717695298",
+    "30718017684",
+    "30718204972",
+    "30718672925",
+    "30718788109",
+    "30718889894",
+    "30718966392",
+    "30719268249",
+    "33508358259",
+    "33522332459",
+    "33527019759",
+    "33576351149",
+    "33681246989",
+    "33702400169",
+    "33707257569",
+    "33707649319",
+    "33711413079",
+    "33711959659",
+    "33714439869",
+    "33716983159",
+    "33718589199"
+  ]
+}
